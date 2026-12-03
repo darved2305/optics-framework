@@ -19,6 +19,7 @@ from optics_framework.common.events import Event, EventSubscriber, get_event_man
 from optics_framework.common.logging_config import silence_console_logs
 from optics_framework.common.models import CaseKind, State, TestCaseNode
 from optics_framework.common.runner.event_stream import OutputMode
+from optics_framework.common.runner.repeat_trace import TraceTarget
 from optics_framework.helper.execute import (
     ExecuteRunner,
     RunnerArgs,
@@ -51,6 +52,8 @@ class Assignment(NamedTuple):
     include: Optional[list[str]]
     exclude: Optional[list[str]]
     split: bool
+    repeat: int = 1
+    trace: TraceTarget | None = None
 
 
 class _DeviceRun(ExecuteRunner):
@@ -213,7 +216,7 @@ def work(link: Connection, meeting: Connection, stop_link: Connection, assignmen
     silence_console_logs()
     args = RunnerArgs(
         folder_path=assignment.folder_path, output=OutputMode.NONE,
-        include=assignment.include, exclude=assignment.exclude, device=assignment.device,
+        include=assignment.include, exclude=assignment.exclude, device=assignment.device, repeat=assignment.repeat,
     )
     try:
         runner = _DeviceRun(args)
@@ -223,6 +226,8 @@ def work(link: Connection, meeting: Connection, stop_link: Connection, assignmen
     stops = _Stops(stop_link)
     runner.stops = stops
     stops.start()
+    if assignment.trace is not None:
+        runner.observe_repeats(assignment.trace)
     problem = start_problem(runner, assignment.folder_path)
     if problem is not None:
         _report_problem(link, problem.lines, problem.code)

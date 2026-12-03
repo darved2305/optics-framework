@@ -1,5 +1,5 @@
 from collections.abc import Iterator
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from contextvars import ContextVar
 from typing import Any
 
@@ -13,6 +13,12 @@ stored: ContextVar[dict[str, str] | None] = ContextVar("stored", default=None)
 step_stores: ContextVar[set[str] | None] = ContextVar("step_stores", default=None)
 # A device of a pool run meets the others through this: (point, value, timeout_s) -> every device's value by its name.
 devices_meeting: ContextVar[Any] = ContextVar("devices_meeting", default=None)
+repeat_recorder: ContextVar[Any] = ContextVar("repeat_recorder", default=None)
+
+
+def observe_nested_step(module: str, index: int, keyword: str):
+    recorder = repeat_recorder.get()
+    return recorder.child(module, index, keyword) if recorder is not None else nullcontext()
 
 
 @contextmanager
