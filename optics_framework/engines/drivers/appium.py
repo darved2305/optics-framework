@@ -692,7 +692,10 @@ class Appium(DriverInterface):
     def observe_repeat_step(self) -> StepObservation | None:
         if self.driver is None:
             return None
-        platform = self.native_ui_platform or "html"
+        platform = self.native_ui_platform()
+        if platform is None:
+            web = self.is_web_ui() or _starts_in_web(self._session_capabilities())
+            platform = "html" if web else self._active_platform()
         return StepObservation(f"appium_{platform}", self.driver.page_source)
 
     def _is_session_alive(self) -> bool:
