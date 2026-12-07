@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="tmpwhhemt45" id="432cf982-80e3-479e-995e-1cd71395116f" tests="1" failures="0" errors="0" skipped="0" time="0.62" timestamp="2026-12-07T17:58:46.274+05:30">
+    <testcase name="Checkout" id="3b9ec6f4-9f0c-4d81-8d16-71700c03618a" classname="tmpwhhemt45" kind="test" time="0.62" timestamp="2026-12-07T17:58:46.274+05:30" status="PASS">
+      <kw name="Open Canvas" type="setup" status="PASS" starttime="20261207 17:58:46.274" endtime="20261207 17:58:46.852" elapsed="0.58">
+        <kw name="Launch App" status="PASS" starttime="20261207 17:58:46.274" endtime="20261207 17:58:46.852" elapsed="0.58" />
+      </kw>
+      <kw name="Click Visual Checkout" type="setup" status="PASS" starttime="20261207 17:58:46.853" endtime="20261207 17:58:46.893" elapsed="0.04">
+        <kw name="Press Element" status="PASS" starttime="20261207 17:58:46.853" endtime="20261207 17:58:46.892" elapsed="0.04">
+          <lookup strategy="Image" time="0.005" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying ImageDetectionStrategy on 'optics-image-acfeb0c40926445119bb82f45f9f42fef9b14b0aa12a01de34baef3c6068c0ba.png' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>
