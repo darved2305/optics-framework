@@ -7,70 +7,70 @@
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 84.8,
+      "elapsed_ms": 63.69,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 63.15,
+      "elapsed_ms": 85.39,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 66.09,
+      "elapsed_ms": 66.25,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 66.29,
+      "elapsed_ms": 63.56,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 63.75,
+      "elapsed_ms": 51.42,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 65.32,
+      "elapsed_ms": 49.28,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 65.34,
+      "elapsed_ms": 47.16,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 64.55,
+      "elapsed_ms": 47.12,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 65.8,
+      "elapsed_ms": 48.35,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 0,
-      "elapsed_ms": 66.91,
+      "elapsed_ms": 49.49,
       "elements": "Order 1042",
       "source": "Order 1043"
     }

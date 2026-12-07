@@ -2,75 +2,75 @@
   "driver": "playwright",
   "label": "parent",
   "checkout": "wt-read-flows",
-  "head": "fd0ba8a1f980c3f60036757e00cedf5fdc7562d3",
+  "head": "fde11e1c5766ebeeb3fca8f293ca48bc3ce0a84c",
   "samples": [
     {
       "reads": 2,
-      "settles": 2,
-      "elapsed_ms": 1076.28,
+      "settles": 1,
+      "elapsed_ms": 559.68,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 1,
-      "elapsed_ms": 547.91,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 2,
-      "elapsed_ms": 1056.5,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 1,
-      "elapsed_ms": 545.68,
+      "elapsed_ms": 546.36,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 2,
-      "elapsed_ms": 1067.44,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 1,
-      "elapsed_ms": 582.38,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 1,
-      "elapsed_ms": 575.57,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 1,
-      "elapsed_ms": 561.13,
-      "elements": "Order 1042",
-      "source": "Order 1043"
-    },
-    {
-      "reads": 2,
-      "settles": 1,
-      "elapsed_ms": 563.04,
+      "elapsed_ms": 1066.78,
       "elements": "Order 1042",
       "source": "Order 1043"
     },
     {
       "reads": 2,
       "settles": 2,
-      "elapsed_ms": 1063.3,
+      "elapsed_ms": 1077.27,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1082.4,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 567.8,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1075.54,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1091.2,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 559.76,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 566.14,
       "elements": "Order 1042",
       "source": "Order 1043"
     }
