@@ -1,0 +1,81 @@
+{
+  "elements": [
+    {
+      "text": "CHECKOUT \u00b7 CONFIRMATION",
+      "bounds": {
+        "x1": 295,
+        "y1": 101,
+        "x2": 508,
+        "y2": 119
+      },
+      "xpath": "//small[normalize-space(.)=\"CHECKOUT \u00b7 CONFIRMATION\"]",
+      "extra": {
+        "tag": "small",
+        "class": null,
+        "id": null,
+        "role": null,
+        "type": null,
+        "href": null
+      },
+      "loc": "xpath=//small[normalize-space()='CHECKOUT \u00b7 CONFIRMATION']"
+    },
+    {
+      "text": "Your order is ready",
+      "bounds": {
+        "x1": 295,
+        "y1": 132,
+        "x2": 985,
+        "y2": 175
+      },
+      "xpath": "//h1[normalize-space(.)=\"Your order is ready\"]",
+      "extra": {
+        "tag": "h1",
+        "class": null,
+        "id": null,
+        "role": null,
+        "type": null,
+        "href": null
+      },
+      "loc": "xpath=//h1[normalize-space()='Your order is ready']"
+    },
+    {
+      "text": "The order action changes when the backend publishes a new revision.",
+      "bounds": {
+        "x1": 295,
+        "y1": 193,
+        "x2": 985,
+        "y2": 214
+      },
+      "xpath": "//p[normalize-space(.)=\"The order action changes when the backend publishes a new revision.\"]",
+      "extra": {
+        "tag": "p",
+        "class": null,
+        "id": null,
+        "role": null,
+        "type": null,
+        "href": null
+      },
+      "loc": "xpath=//p[normalize-space()='The order action changes when the backend publishes a new revision.']"
+    },
+    {
+      "text": "Order 1042",
+      "bounds": {
+        "x1": 295,
+        "y1": 232,
+        "x2": 434,
+        "y2": 281
+      },
+      "xpath": "//button[@id=\"revision\"]",
+      "extra": {
+        "id": "revision",
+        "tag": "button",
+        "class": null,
+        "role": null,
+        "type": null,
+        "href": null
+      },
+      "loc": "css=#revision"
+    }
+  ],
+  "page_source": "<html><head><meta charset=\"utf-8\"><title>Optics checkout fixture</title>\n<style>\nbody{margin:0;background:#edf1f6;color:#172b44;font:18px system-ui}main{margin:7vh auto;width:min(690px,85vw);padding:42px;background:white;border:1px solid #d2dbe5;border-radius:22px}small{color:#376385;font-weight:700}h1{margin:12px 0 8px}p{color:#475b71}button{background:#005e71;color:white;padding:14px 22px;border:0;border-radius:9px;font:600 18px system-ui}\n</style>\n</head><body><main><small>CHECKOUT \u00b7 CONFIRMATION</small><h1>Your order is ready</h1><p>The order action changes when the backend publishes a new revision.</p><button id=\"revision\">Order 1043</button></main>\n</body></html>"
+}

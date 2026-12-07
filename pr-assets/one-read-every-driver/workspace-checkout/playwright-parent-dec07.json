@@ -1,0 +1,78 @@
+{
+  "driver": "playwright",
+  "label": "parent",
+  "checkout": "wt-read-flows",
+  "head": "fd0ba8a1f980c3f60036757e00cedf5fdc7562d3",
+  "samples": [
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1076.28,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 547.91,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1056.5,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 545.68,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1067.44,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 582.38,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 575.57,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 561.13,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 1,
+      "elapsed_ms": 563.04,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 2,
+      "elapsed_ms": 1063.3,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    }
+  ]
+}

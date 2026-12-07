@@ -1,0 +1,78 @@
+{
+  "driver": "selenium",
+  "label": "parent",
+  "checkout": "wt-read-flows",
+  "head": "fd0ba8a1f980c3f60036757e00cedf5fdc7562d3",
+  "samples": [
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 80.58,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 69.29,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 48.16,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 49.84,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 47.33,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 48.0,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 68.22,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 65.47,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 67.95,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    },
+    {
+      "reads": 2,
+      "settles": 0,
+      "elapsed_ms": 69.88,
+      "elements": "Order 1042",
+      "source": "Order 1043"
+    }
+  ]
+}
