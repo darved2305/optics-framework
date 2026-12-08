@@ -1,0 +1,3 @@
+MCP client cancelled live Chromium navigation true
+MCP while driver still blocked [true, "Session bf2c71ab-8c41-47b5-930a-47583a714d5a is busy.\nNext: The previous action is still running; retry shortly.", null]
+MCP after driver settled and session stopped [true, "Failure evidence not found", null]

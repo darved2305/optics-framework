@@ -1,0 +1,27 @@
+REST Enter Text "SUCCESS"
+REST Press Element "SUCCESS"
+REST Assert Presence "SUCCESS"
+REST locator failure [404, {"detail": {"type": "optics:element", "code": "E0201", "status": 404, "message": "'css=#synthetic-missing-840' is not on the screen.", "hint": "Make sure that the screen shows the element when this step starts, or correct its locator.", "details": null, "meta": null, "cause": null}}]
+REST stop 200
+REST after stop {"/events": 404, "/variables": 404, "/v1/failure-evidence/{ref}": 404}
+REST Enter Text "SUCCESS"
+REST Press Element "SUCCESS"
+REST Assert Presence "SUCCESS"
+REST driver failure [500, {"detail": {"type": "optics:driver", "code": "E0102", "status": 500, "message": "Page.goto: net::ERR_UNSAFE_PORT at http://127.0.0.1:1/synthetic-navigation-487\nCall log:\n  - navigating to \"http://127.0.0.1:1/synthetic-navigation-487\", waiting until \"domcontentloaded\"\n", "hint": "Make sure that the device and its driver server are on and that you can reach them. Run 'optics doctor' to examine the setup.", "details": null, "meta": null, "cause": null}}]
+REST stop 200
+REST after stop {"/events": 404, "/variables": 404, "/v1/failure-evidence/{ref}": 404}
+REST benchmark {"mode": "main", "samples": 80, "median_ms": 10.98, "p95_ms": 11.64}
+MCP type_text "type_text \"css=#email\" -> ok (Text) · verified: unknown (add expect_present/expect_absent to verify)"
+MCP tap "tap \"css=#pay\" -> ok (Text) · verified: unknown (add expect_present/expect_absent to verify)"
+MCP check "check -> passed"
+MCP locator failure [true, "tap \"css=#synthetic-missing-840\" -> FAIL · verified: fail\n[E0201] not found: tried css=#synthetic-missing-840.\nNext: Pick a ref from the current screen.\nscreen 95e174 · 5 rows\ne1 h1 \"Checkout\"\ne2 label \"Email\" [tap]\ne3 input \"Email\" [tap,input] = \"synthetic-input-265\" #email\ne4 button \"Place order\" [tap] #pay\ne5 p \"Order placed\" #receipt", null]
+MCP stop [false, "session 225acc37-4724-480d-8770-c76e71671892 terminated. Its 5 recorded steps are at optics://session/225acc37-4724-480d-8770-c76e71671892/steps.\nTo make them a suite, read optics://project-format and follow https://optics-framework.org/.well-known/agent-skills/write-a-suite/SKILL.md\nBuild the suite only from the recorded rows. Use only keywords this session ran, and keep each recorded locator: never replace one with Press By Percentage.\nmodule_name,module_step,param_1,param_2\nrecorded,Launch App,http://127.0.0.1:51541/synthetic-url-342\nrecorded,Enter Text,css=#email,synthetic-input-265\nrecorded,Press Element,css=#pay\nrecorded,Assert Presence,Order placed,rule=all\nElement_Name,Element_ID\nIf Optics got in your way, or did well, tell its maintainers with send_feedback."]
+MCP after stop observe [true, "Session '225acc37-4724-480d-8770-c76e71671892' has ended. It was ended by terminate_session. Its 5 recorded steps are at optics://session/225acc37-4724-480d-8770-c76e71671892/steps.\nNext: Start a session."]
+MCP after stop tools []
+MCP type_text "type_text \"css=#email\" -> ok (Text) · verified: unknown (add expect_present/expect_absent to verify)"
+MCP tap "tap \"css=#pay\" -> ok (Text) · verified: unknown (add expect_present/expect_absent to verify)"
+MCP check "check -> passed"
+MCP driver failure [true, "[E0102] Page.goto: net::ERR_UNSAFE_PORT at http://127.0.0.1:1/synthetic-navigation-487\nCall log:\n  - navigating to \"http://127.0.0.1:1/synthetic-navigation-487\", waiting until \"domcontentloaded\"\n", null]
+MCP stop [false, "session b27dcf5c-51bc-4497-af95-ff2c96391229 terminated. Its 4 recorded steps are at optics://session/b27dcf5c-51bc-4497-af95-ff2c96391229/steps.\nTo make them a suite, read optics://project-format and follow https://optics-framework.org/.well-known/agent-skills/write-a-suite/SKILL.md\nBuild the suite only from the recorded rows. Use only keywords this session ran, and keep each recorded locator: never replace one with Press By Percentage.\nmodule_name,module_step,param_1,param_2\nrecorded,Launch App,http://127.0.0.1:51541/synthetic-url-342\nrecorded,Enter Text,css=#email,synthetic-input-265\nrecorded,Press Element,css=#pay\nrecorded,Assert Presence,Order placed,rule=all\nElement_Name,Element_ID\nIf Optics got in your way, or did well, tell its maintainers with send_feedback."]
+MCP after stop observe [true, "Session 'b27dcf5c-51bc-4497-af95-ff2c96391229' has ended. It was ended by terminate_session. Its 4 recorded steps are at optics://session/b27dcf5c-51bc-4497-af95-ff2c96391229/steps.\nNext: Start a session."]
+MCP after stop tools []

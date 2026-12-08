@@ -1,0 +1,9 @@
+REST benchmark {"mode": "main", "samples": 80, "median_ms": 10.86, "p95_ms": 12.36}
+REST benchmark {"mode": "branch off", "samples": 80, "median_ms": 11.12, "p95_ms": 12.21}
+REST benchmark {"mode": "branch opted in", "samples": 80, "median_ms": 11.05, "p95_ms": 12.04}
+REST benchmark {"mode": "branch off", "samples": 80, "median_ms": 11.11, "p95_ms": 11.67}
+REST benchmark {"mode": "branch opted in", "samples": 80, "median_ms": 13.7, "p95_ms": 20.03}
+REST benchmark {"mode": "main", "samples": 80, "median_ms": 10.96, "p95_ms": 11.63}
+REST benchmark {"mode": "branch opted in", "samples": 80, "median_ms": 11.04, "p95_ms": 12.06}
+REST benchmark {"mode": "main", "samples": 80, "median_ms": 11.01, "p95_ms": 11.71}
+REST benchmark {"mode": "branch off", "samples": 80, "median_ms": 11.13, "p95_ms": 12.25}
