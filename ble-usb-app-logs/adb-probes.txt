@@ -1,0 +1,7 @@
+device_collectors_before = []
+guarded stream diagnostic command = ['emulator-adapter/adb', '-t', '1', 'shell', '-T', "trap '' HUP; exec timeout", '-k', '0.2', '0.45', 'logcat', '-B', '-b', 'main', '--uid=10194', '-T', '2100000000.000000000']
+host_deadline_wall_ms = 256.9; E0102: ADB timed out while reading USB application logs
+first_zero_device_collectors_ms = 517.5
+device_collectors_after = []
+host_collectors_after = []
+noise remains in device ring = E/OpticsFixture(12435): OTHER_APP failure while checkout is under test

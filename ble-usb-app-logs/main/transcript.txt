@@ -1,0 +1,14 @@
+10:51:26 INFO     ble dongle ready: airhand 0.1.6 id=FAKE0001         ble.py:255
+         INFO     ble host: Phone                                     ble.py:269
+setup_ms=10.5
+         INFO     output_dir is required. Pass it from the          utils.py:739
+                  session's execution_output_path.
+10:51:28 INFO     Pressing by coordinates: (160, 352)     action_keyword.py:1019
+10:51:31 INFO     output_dir is required. Pass it from the          utils.py:739
+                  session's execution_output_path.
+         ERROR    Error calling 'read_logs' on           instance_fallback.py:60
+                  <optics_framework.engines.drivers.ble.
+                  BLEDriver object at 0x119189be0>:
+                  E0105: 'read_logs' is not supported by
+                  the BLEDriver driver.
+get_logs_ms=0.7 E0105: 'read_logs' is not supported by the BLEDriver driver.

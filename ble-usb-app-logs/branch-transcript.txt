@@ -1,0 +1,51 @@
+10:55:31 INFO     ble dongle ready: airhand 0.1.6 id=FAKE0001         ble.py:277
+         INFO     ble host: Phone                                     ble.py:291
+setup_ms=73.9
+         INFO     output_dir is required. Pass it from the          utils.py:739
+                  session's execution_output_path.
+10:55:33 INFO     Pressing by coordinates: (160, 352)     action_keyword.py:1019
+10:55:35 INFO     output_dir is required. Pass it from the          utils.py:739
+                  session's execution_output_path.
+first_get_logs_ms=113.1
+[
+  {
+    "timestamp": "2026-12-08T05:25:33.183+00:00",
+    "level": "error",
+    "source": "logcat",
+    "message": "11634 11634 E OpticsFixture: CHECKOUT_FAILED gateway=simulated_timeout secret=****"
+  },
+  {
+    "timestamp": "2026-12-08T05:25:33.210+00:00",
+    "level": "error",
+    "source": "logcat",
+    "message": "11766 11766 E re.target:retry: Not starting debugger since process cannot load the jdwp agent."
+  }
+]
+contains synthetic secret -> []
+secondary_process -> 11766 11766 W OpticsFixture: CHECKOUT_SECONDARY retry queue stopped
+incremental after first call -> []
+contains other app marker -> []
+10:55:40 INFO     Pressing by coordinates: (160, 352)     action_keyword.py:1019
+restart -> 11985 11985 E OpticsFixture: CHECKOUT_FAILED gateway=simulated_timeout secret=****
+10:55:44 INFO     Pressing by coordinates: (160, 352)     action_keyword.py:1019
+fatal -> 12213 12213 E AndroidRuntime: FATAL EXCEPTION: main
+Process: org.optics.logfixture.target, PID: 12213
+java.lang.IllegalStateException: OPTICS_CONTROLLED_CRASH checkout submit failed
+	at org.optics.logfixture.FailureActivity.lambda$onCreate$0$org-optics-logfixture-FailureActivity(FailureActivity.java:39)
+	at org.optics.logfixture.FailureActivity$$ExternalSyntheticLambda0.onClick(Unknown Source:8)
+	at android.view.View.performClick(View.java:7659)
+	at android.view.View.performClickInternal(View.java:7636)
+	at android.view.View.-$$Nest$mperformClickInternal(Unknown Source:0)
+	at android.view.View$PerformClick.run(View.java:30156)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8177)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+         INFO     output_dir is required. Pass it from the          utils.py:739
+                  session's execution_output_path.
+collector_processes_on_device: []

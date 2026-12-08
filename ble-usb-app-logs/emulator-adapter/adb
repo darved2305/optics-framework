@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [[ "$*" == 'devices -l' ]]; then
+  "${OPTICS_REAL_ADB:?}" devices -l | sed -E 's/^(emulator-5584 +device +)/\1usb:emulator-evidence /'
+else
+  exec "${OPTICS_REAL_ADB:?}" "$@"
+fi

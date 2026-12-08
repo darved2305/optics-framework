@@ -1,0 +1,15 @@
+session 477cb590-65dc-4522-ab83-0fe7c4e79c6c-qa (qa, ble)
+run_keyword cannot run here: close_window, execute_script, get_app_version, get_clipboard_text, get_dialog_message, get_text, get_window_titles, handle_dialogs, rotate_device, send_app_to_background, set_clipboard_text, switch_window, upload_file, wait_for_download, wait_for_response
+No OCR engine: observe and check cannot list a camera's rows; pass text_detection to read them.
+Pass session_id on every call. A value kept with store_as on one device is ${name} on each of them.
+run_keyword press_by_coordinates -> ok · verified: unknown (add expect_present/expect_absent to verify)
+The screen could not be read. Expectations were not checked.
+mcp_get_logs_ms=128.2
+run_keyword get_logs -> ok · verified: unknown (add expect_present/expect_absent to verify)
+The screen could not be read. Expectations were not checked.
+result: 1 log lines, oldest first
+  error logcat: 12363 12363 E OpticsFixture: CHECKOUT_FAILED gateway=simulated_timeout secret=****
+run_keyword get_logs -> ok · verified: unknown (add expect_present/expect_absent to verify)
+The screen could not be read. Expectations were not checked.
+result: 0 log lines, oldest first
+collector_processes_on_device: []
