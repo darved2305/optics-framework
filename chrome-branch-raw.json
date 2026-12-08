@@ -1,0 +1,111 @@
+{
+  "chrome": "158.0.8127.108",
+  "responses": [
+    {
+      "caller": "alice",
+      "method": "POST",
+      "path": "/v1/sessions/start",
+      "http": 200,
+      "retry_after": null,
+      "session": "[redacted]"
+    },
+    {
+      "caller": "bob",
+      "method": "POST",
+      "path": "/v1/sessions/start",
+      "http": 503,
+      "retry_after": "5",
+      "detail": {
+        "type": "optics:driver",
+        "code": "E0107",
+        "status": 503,
+        "message": "BrowserStack has no device capacity available.",
+        "hint": "Retry after another session ends.",
+        "details": null,
+        "meta": null,
+        "cause": null
+      }
+    },
+    {
+      "caller": "alice",
+      "method": "DELETE",
+      "path": "/v1/sessions/[session]/stop",
+      "http": 200,
+      "retry_after": null
+    },
+    {
+      "caller": "bob",
+      "method": "POST",
+      "path": "/v1/sessions/start",
+      "http": 200,
+      "retry_after": null,
+      "session": "[redacted]"
+    },
+    {
+      "caller": "bob",
+      "method": "DELETE",
+      "path": "/v1/sessions/[session]/stop",
+      "http": 200,
+      "retry_after": null
+    }
+  ],
+  "provider_calls": [
+    {
+      "method": "GET",
+      "path": "/team/devices.json"
+    },
+    {
+      "method": "GET",
+      "path": "/team/plan.json"
+    },
+    {
+      "method": "POST",
+      "path": "/session"
+    },
+    {
+      "method": "POST",
+      "path": "/session/fixture-1/context"
+    },
+    {
+      "method": "GET",
+      "path": "/session/fixture-1/window/rect"
+    },
+    {
+      "method": "GET",
+      "path": "/team/devices.json"
+    },
+    {
+      "method": "GET",
+      "path": "/team/plan.json"
+    },
+    {
+      "method": "DELETE",
+      "path": "/session/[session]"
+    },
+    {
+      "method": "GET",
+      "path": "/team/devices.json"
+    },
+    {
+      "method": "GET",
+      "path": "/team/plan.json"
+    },
+    {
+      "method": "POST",
+      "path": "/session"
+    },
+    {
+      "method": "POST",
+      "path": "/session/fixture-2/context"
+    },
+    {
+      "method": "GET",
+      "path": "/session/fixture-2/window/rect"
+    },
+    {
+      "method": "DELETE",
+      "path": "/session/[session]"
+    }
+  ],
+  "provider_live_count": 0
+}

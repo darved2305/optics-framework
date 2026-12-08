@@ -1,0 +1,61 @@
+{
+  "chrome": "158.0.8127.108",
+  "responses": [
+    {
+      "caller": "alice",
+      "method": "POST",
+      "path": "/v1/sessions/start",
+      "http": 422,
+      "retry_after": null,
+      "detail": [
+        {
+          "loc": [
+            "body",
+            "devices",
+            "phone",
+            "driver_sources"
+          ],
+          "msg": "Field required"
+        },
+        {
+          "loc": [
+            "body",
+            "devices",
+            "phone",
+            "lease"
+          ],
+          "msg": "Extra inputs are not permitted"
+        }
+      ]
+    },
+    {
+      "caller": "bob",
+      "method": "POST",
+      "path": "/v1/sessions/start",
+      "http": 422,
+      "retry_after": null,
+      "detail": [
+        {
+          "loc": [
+            "body",
+            "devices",
+            "phone",
+            "driver_sources"
+          ],
+          "msg": "Field required"
+        },
+        {
+          "loc": [
+            "body",
+            "devices",
+            "phone",
+            "lease"
+          ],
+          "msg": "Extra inputs are not permitted"
+        }
+      ]
+    }
+  ],
+  "provider_calls": [],
+  "provider_live_count": 0
+}
