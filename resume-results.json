@@ -1,0 +1,112 @@
+{
+  "track": "resume",
+  "sample": 1,
+  "sha": "b10ca993960ac0deafd986d319cf3fe9bb4905b0",
+  "first": {
+    "seconds": 7.661264082998969,
+    "seconds_to_boundary": 7.118067083065398,
+    "exit": -9
+  },
+  "first_snapshot": {
+    "receipts": [
+      "failed",
+      "passed",
+      "hold-a",
+      "hold-b"
+    ],
+    "root_junit": false,
+    "root_html": false,
+    "devices": {
+      "PH2": [
+        {
+          "name": "failed",
+          "status": "FAIL",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 4.68
+        },
+        {
+          "name": "hold-b",
+          "status": "ERROR",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 0.05
+        }
+      ],
+      "PH1": [
+        {
+          "name": "passed",
+          "status": "PASS",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 3.07
+        },
+        {
+          "name": "hold-a",
+          "status": "ERROR",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 1.69
+        }
+      ]
+    }
+  },
+  "finish": {
+    "seconds": 4.324710917077027,
+    "seconds_to_boundary": null,
+    "exit": 1
+  },
+  "final_receipts": {
+    "failed": 1,
+    "passed": 1,
+    "hold-a": 1,
+    "hold-b": 1,
+    "pending": 1
+  },
+  "junit": [
+    {
+      "name": "passed",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": "attempts/91d00e0fc5124672adb8ae76f5a8f8ea",
+      "interrupted": null,
+      "seconds": 3.07
+    },
+    {
+      "name": "pending",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": "attempts/b24797f4cc99457aaeea20cceb7803b4",
+      "interrupted": null,
+      "seconds": 0.17
+    },
+    {
+      "name": "hold-a",
+      "status": "ERROR",
+      "device": "PH1",
+      "attempt": "attempts/91d00e0fc5124672adb8ae76f5a8f8ea",
+      "interrupted": "true",
+      "seconds": 0.0
+    },
+    {
+      "name": "failed",
+      "status": "FAIL",
+      "device": "PH2",
+      "attempt": "attempts/91d00e0fc5124672adb8ae76f5a8f8ea",
+      "interrupted": null,
+      "seconds": 4.68
+    },
+    {
+      "name": "hold-b",
+      "status": "ERROR",
+      "device": "PH2",
+      "attempt": "attempts/91d00e0fc5124672adb8ae76f5a8f8ea",
+      "interrupted": "true",
+      "seconds": 0.0
+    }
+  ]
+}

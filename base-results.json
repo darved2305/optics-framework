@@ -1,0 +1,112 @@
+{
+  "track": "restart",
+  "sample": 1,
+  "sha": "d99226bd7541415b09615b10296e280478f4f05e",
+  "first": {
+    "seconds": 7.478062957990915,
+    "seconds_to_boundary": 7.202706624986604,
+    "exit": -9
+  },
+  "first_snapshot": {
+    "receipts": [
+      "passed",
+      "failed",
+      "hold-a",
+      "hold-b"
+    ],
+    "root_junit": false,
+    "root_html": false,
+    "devices": {
+      "PH2": [
+        {
+          "name": "failed",
+          "status": "FAIL",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 4.64
+        },
+        {
+          "name": "hold-b",
+          "status": "ERROR",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 0.05
+        }
+      ],
+      "PH1": [
+        {
+          "name": "passed",
+          "status": "PASS",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 3.08
+        },
+        {
+          "name": "hold-a",
+          "status": "ERROR",
+          "device": null,
+          "attempt": null,
+          "interrupted": null,
+          "seconds": 2.34
+        }
+      ]
+    }
+  },
+  "finish": {
+    "seconds": 7.65444304200355,
+    "seconds_to_boundary": null,
+    "exit": 1
+  },
+  "final_receipts": {
+    "passed": 2,
+    "failed": 2,
+    "hold-a": 2,
+    "hold-b": 2,
+    "pending": 1
+  },
+  "junit": [
+    {
+      "name": "passed",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": null,
+      "interrupted": null,
+      "seconds": 3.08
+    },
+    {
+      "name": "hold-a",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": null,
+      "interrupted": null,
+      "seconds": 0.05
+    },
+    {
+      "name": "hold-b",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": null,
+      "interrupted": null,
+      "seconds": 0.05
+    },
+    {
+      "name": "pending",
+      "status": "PASS",
+      "device": "PH1",
+      "attempt": null,
+      "interrupted": null,
+      "seconds": 0.04
+    },
+    {
+      "name": "failed",
+      "status": "FAIL",
+      "device": "PH2",
+      "attempt": null,
+      "interrupted": null,
+      "seconds": 4.65
+    }
+  ]
+}
