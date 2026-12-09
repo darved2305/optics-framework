@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-capture-off" id="2209fab9-c049-4ac4-a306-b8bc2dc52ff0" tests="2" failures="1" errors="0" skipped="0" time="0.63" timestamp="2026-12-09T16:35:47.350+05:30">
+    <testcase name="Checkout" id="dd956ce2-3888-400f-8e85-646df0d4eaf1" classname="branch-capture-off" kind="test" time="0.63" timestamp="2026-12-09T16:35:47.350+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:47.350" endtime="20261209 16:35:47.983" elapsed="0.63">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:47.351" endtime="20261209 16:35:47.983" elapsed="0.63" />
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-detection" classname="branch-capture-off" kind="test" time="0" status="FAIL">
+      <failure message="ERR_SESSION | critical | Session expired | The checkout session expired" type="OnScreenError" code="ERR_SESSION">ERR_SESSION | critical | Session expired | The checkout session expired</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

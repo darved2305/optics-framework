@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main-bad-ocr" id="db4e5f12-7d10-4f76-8cd3-d076ae259d32" tests="1" failures="0" errors="0" skipped="0" time="0.88" timestamp="2026-12-09T16:35:38.573+05:30">
+    <testcase name="Checkout" id="e7952473-dcf0-4056-9c68-a77c58ca0bd8" classname="main-bad-ocr" kind="test" time="0.88" timestamp="2026-12-09T16:35:38.573+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:38.573" endtime="20261209 16:35:39.450" elapsed="0.88">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:38.573" endtime="20261209 16:35:39.450" elapsed="0.88" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

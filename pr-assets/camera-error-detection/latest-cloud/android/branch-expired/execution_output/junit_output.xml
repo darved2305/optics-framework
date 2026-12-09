@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-expired" id="2e9c619e-d7d8-4ec4-b0c8-55c6977e49cc" tests="2" failures="1" errors="0" skipped="0" time="1.06" timestamp="2026-12-09T16:35:35.614+05:30">
+    <testcase name="Checkout" id="7e1935c7-d551-44a1-a2b5-3b1d2f615a3c" classname="branch-expired" kind="test" time="1.06" timestamp="2026-12-09T16:35:35.614+05:30" status="PASS">
+      <kw name="Open checkout" type="setup" status="PASS" starttime="20261209 16:35:35.614" endtime="20261209 16:35:36.673" elapsed="1.06">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:35.614" endtime="20261209 16:35:36.278" elapsed="0.66" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:35:36.279" endtime="20261209 16:35:36.673" elapsed="0.39">
+          <lookup strategy="OCR" time="0.176" />
+          <log>Asserting (assert_elements) elements: ['Session expired'] with rule: any and timeout: 1.999992833007127s</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextDetectionStrategy on '['Session expired']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-detection" classname="branch-expired" kind="test" time="0" status="FAIL">
+      <failure message="ERR_SESSION | critical | Session expired | The checkout session expired" type="OnScreenError" code="ERR_SESSION">ERR_SESSION | critical | Session expired | The checkout session expired</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="page-source-control" id="f6cafa5b-2e4d-4f30-8597-3a10499aba84" tests="2" failures="1" errors="0" skipped="0" time="0.57" timestamp="2026-12-09T16:35:17.378+05:30">
+    <testcase name="Checkout" id="8167e4ea-0f57-417e-8b8a-33f152bb56f2" classname="page-source-control" kind="test" time="0.57" timestamp="2026-12-09T16:35:17.378+05:30" status="PASS">
+      <kw name="Open checkout" type="setup" status="PASS" starttime="20261209 16:35:17.378" endtime="20261209 16:35:17.947" elapsed="0.57">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:17.379" endtime="20261209 16:35:17.947" elapsed="0.57" />
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-detection" classname="page-source-control" kind="test" time="0" status="FAIL">
+      <failure message="ERR_SESSION | critical | Session expired | The checkout session expired" type="OnScreenError" code="ERR_SESSION">ERR_SESSION | critical | Session expired | The checkout session expired</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

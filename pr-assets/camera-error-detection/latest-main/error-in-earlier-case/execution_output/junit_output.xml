@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="error-in-earlier-case" id="54583921-e35c-4108-a5a2-0af8bfe888fe" tests="2" failures="0" errors="0" skipped="0" time="0.64" timestamp="2026-12-09T16:35:22.504+05:30">
+    <testcase name="Checkout" id="ac740473-bafc-4671-bb27-d65a9915642e" classname="error-in-earlier-case" kind="test" time="0.62" timestamp="2026-12-09T16:35:22.504+05:30" status="PASS">
+      <kw name="Open checkout" type="setup" status="PASS" starttime="20261209 16:35:22.504" endtime="20261209 16:35:23.120" elapsed="0.62">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:22.504" endtime="20261209 16:35:23.120" elapsed="0.62" />
+      </kw>
+    </testcase>
+    <testcase name="Home" id="4455388f-8abe-4399-b816-4de2152763b3" classname="error-in-earlier-case" kind="test" time="0.02" timestamp="2026-12-09T16:35:23.121+05:30" status="PASS">
+      <kw name="Open home" type="setup" status="PASS" starttime="20261209 16:35:23.121" endtime="20261209 16:35:23.140" elapsed="0.02">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:23.121" endtime="20261209 16:35:23.140" elapsed="0.02" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

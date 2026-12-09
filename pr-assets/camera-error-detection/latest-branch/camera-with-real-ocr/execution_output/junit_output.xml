@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="camera-with-real-ocr" id="bd805871-a3b3-4e64-9c0e-8525338dc232" tests="2" failures="1" errors="0" skipped="0" time="0.67" timestamp="2026-12-09T16:35:27.235+05:30">
+    <testcase name="Checkout" id="a36f3ddd-da19-423c-ac96-6dd4efb71228" classname="camera-with-real-ocr" kind="test" time="0.67" timestamp="2026-12-09T16:35:27.235+05:30" status="PASS">
+      <kw name="Open checkout" type="setup" status="PASS" starttime="20261209 16:35:27.235" endtime="20261209 16:35:27.901" elapsed="0.67">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:27.235" endtime="20261209 16:35:27.777" elapsed="0.54" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:35:27.778" endtime="20261209 16:35:27.901" elapsed="0.12">
+          <lookup strategy="OCR" time="0.118" />
+          <log>Asserting (assert_elements) elements: ['Session expired'] with rule: any and timeout: 1.99999508401379s</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextDetectionStrategy on '['Session expired']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-detection" classname="camera-with-real-ocr" kind="test" time="0" status="FAIL">
+      <failure message="ERR_SESSION | critical | Session expired | The checkout session expired" type="OnScreenError" code="ERR_SESSION">ERR_SESSION | critical | Session expired | The checkout session expired</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

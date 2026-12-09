@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main-mixed" id="1f353d9d-ad1e-47c9-a272-26fa7048268a" tests="3" failures="0" errors="0" skipped="0" time="0.11" timestamp="2026-12-09T16:35:44.885+05:30">
+    <testcase name="Checkout" id="8e64d38b-3f30-4f1b-95cb-300d84aaf4ff" classname="main-mixed" kind="test" time="0.01" timestamp="2026-12-09T16:35:44.885+05:30" status="PASS">
+      <kw name="Open" type="setup" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:44.885" endtime="20261209 16:35:44.900" elapsed="0.01">
+        <kw name="Launch App" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:44.885" endtime="20261209 16:35:44.899" elapsed="0.01" />
+      </kw>
+    </testcase>
+    <testcase name="Home" id="a4518bf1-b515-47fb-8b37-acd6fb20c31b" classname="main-mixed" kind="test" time="0.01" timestamp="2026-12-09T16:35:44.900+05:30" status="PASS">
+      <kw name="Ready" type="setup" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:44.900" endtime="20261209 16:35:44.911" elapsed="0.01">
+        <kw name="Launch App" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:44.900" endtime="20261209 16:35:44.911" elapsed="0.01" />
+      </kw>
+    </testcase>
+    <testcase name="Suite Teardown" id="8d1d136a-6d45-4b38-90a9-4764f97fdefc" classname="main-mixed" kind="suite_teardown" time="0.09" timestamp="2026-12-09T16:35:45.659+05:30" status="PASS">
+      <kw name="Close" type="setup" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:45.660" endtime="20261209 16:35:45.709" elapsed="0.05">
+        <kw name="Close And Terminate App" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:45.660" endtime="20261209 16:35:45.708" elapsed="0.05" />
+      </kw>
+      <kw name="Close" type="setup" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:45.709" endtime="20261209 16:35:45.754" elapsed="0.05">
+        <kw name="Close And Terminate App" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:45.709" endtime="20261209 16:35:45.754" elapsed="0.04" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

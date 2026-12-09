@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main-bad-frame" id="177ea3fc-7747-4b74-a2ab-8e841c04b738" tests="1" failures="0" errors="0" skipped="0" time="0.84" timestamp="2026-12-09T16:35:36.800+05:30">
+    <testcase name="Checkout" id="5f240a49-fa7d-4acc-9bfe-a011d21a0fb1" classname="main-bad-frame" kind="test" time="0.84" timestamp="2026-12-09T16:35:36.800+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:36.801" endtime="20261209 16:35:37.641" elapsed="0.84">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:36.801" endtime="20261209 16:35:37.641" elapsed="0.84" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-no-rules-or-captures" id="3e0ddd6a-8cab-496b-9488-4628d8990478" tests="1" failures="0" errors="0" skipped="0" time="0.49" timestamp="2026-12-09T16:35:52.711+05:30">
+    <testcase name="Checkout" id="a646edab-ee5e-4637-908d-106b33942335" classname="branch-no-rules-or-captures" kind="test" time="0.49" timestamp="2026-12-09T16:35:52.711+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:52.711" endtime="20261209 16:35:53.200" elapsed="0.49">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:52.711" endtime="20261209 16:35:53.199" elapsed="0.49" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

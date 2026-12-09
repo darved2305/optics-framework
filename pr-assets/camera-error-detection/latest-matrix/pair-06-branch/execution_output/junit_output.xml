@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="pair-06-branch" id="4aa100ad-5d77-4d0e-a01a-7600abd5e249" tests="1" failures="0" errors="0" skipped="0" time="0.56" timestamp="2026-12-09T16:36:07.604+05:30">
+    <testcase name="Home" id="b052df82-6683-401e-a27a-64adc511c06d" classname="pair-06-branch" kind="test" time="0.56" timestamp="2026-12-09T16:36:07.604+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:36:07.604" endtime="20261209 16:36:08.169" elapsed="0.56">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:36:07.604" endtime="20261209 16:36:08.169" elapsed="0.56" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

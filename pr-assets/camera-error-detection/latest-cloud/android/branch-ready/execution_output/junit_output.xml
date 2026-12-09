@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-ready" id="2423c201-f3d7-4a6c-afcc-7d6c7e1f8048" tests="1" failures="0" errors="0" skipped="0" time="1.08" timestamp="2026-12-09T16:35:40.799+05:30">
+    <testcase name="Home" id="2e1d303c-e62e-44f8-8df8-a6c428e5559c" classname="branch-ready" kind="test" time="1.08" timestamp="2026-12-09T16:35:40.799+05:30" status="PASS">
+      <kw name="Open home" type="setup" status="PASS" starttime="20261209 16:35:40.799" endtime="20261209 16:35:41.874" elapsed="1.08">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:40.799" endtime="20261209 16:35:41.490" elapsed="0.69" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:35:41.491" endtime="20261209 16:35:41.874" elapsed="0.38">
+          <lookup strategy="OCR" time="0.163" />
+          <log>Asserting (assert_elements) elements: ['Home is ready'] with rule: any and timeout: 1.9999957920517772s</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextDetectionStrategy on '['Home is ready']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

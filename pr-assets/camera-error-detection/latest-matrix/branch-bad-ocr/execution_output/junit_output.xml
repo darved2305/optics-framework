@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-bad-ocr" id="c5fd6a0f-54cb-48f8-a219-6ec7aeb80264" tests="2" failures="0" errors="1" skipped="0" time="0.48" timestamp="2026-12-09T16:35:49.976+05:30">
+    <testcase name="Checkout" id="9fb90199-87d7-4f89-befa-3a9171c2bb6d" classname="branch-bad-ocr" kind="test" time="0.48" timestamp="2026-12-09T16:35:49.976+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:49.976" endtime="20261209 16:35:50.461" elapsed="0.48">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:49.976" endtime="20261209 16:35:50.460" elapsed="0.48" />
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-check-incomplete" id="65166b36-d39a-4ba6-9dd8-89549768826c" classname="branch-bad-ocr" kind="test" time="0.00" timestamp="2026-12-09T16:35:50.475+05:30" status="ERROR">
+      <error message="Final screen check could not complete. OCR could not read the screenshot: Text detection API request failed: 503 Server Error: OCR unavailable for url: http://127.0.0.1:56831/ocr/detect-text" type="Error" code="X0401">Final screen check could not complete. OCR could not read the screenshot: Text detection API request failed: 503 Server Error: OCR unavailable for url: http://127.0.0.1:56831/ocr/detect-text</error>
+    </testcase>
+  </testsuite>
+</testsuites>

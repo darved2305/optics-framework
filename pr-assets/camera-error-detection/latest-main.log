@@ -1,0 +1,26 @@
+127.0.0.1 - - [09/Dec/2026 16:35:16] "GET /expired.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:16] code 404, message File not found
+127.0.0.1 - - [09/Dec/2026 16:35:16] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:35:16] "GET /ready.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:17] "GET /expired.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:17] code 404, message File not found
+127.0.0.1 - - [09/Dec/2026 16:35:17] "GET /favicon.ico HTTP/1.1" 404 -
+page-source-control exit 1 [('Checkout', 'PASS'), ('on-screen-error-detection', 'FAIL')]
+127.0.0.1 - - [09/Dec/2026 16:35:20] "GET /expired.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:20] code 404, message File not found
+127.0.0.1 - - [09/Dec/2026 16:35:20] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:35:20] "GET /camera.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:20] "GET /camera.jpg HTTP/1.1" 200 -
+camera-with-real-ocr exit 0 [('Checkout', 'PASS')]
+127.0.0.1 - - [09/Dec/2026 16:35:21] "GET /ready.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:21] code 404, message File not found
+127.0.0.1 - - [09/Dec/2026 16:35:21] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:35:21] "GET /camera_healthy.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:21] "GET /camera_healthy.jpg HTTP/1.1" 200 -
+camera-healthy exit 0 [('Home', 'PASS')]
+127.0.0.1 - - [09/Dec/2026 16:35:23] "GET /expired.html HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 16:35:23] code 404, message File not found
+127.0.0.1 - - [09/Dec/2026 16:35:23] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Dec/2026 16:35:23] "GET /ready.html HTTP/1.1" 200 -
+error-in-earlier-case exit 0 [('Checkout', 'PASS'), ('Home', 'PASS')]
+SUMMARY: {'tree_exit': 1, 'camera_exit': 0, 'healthy_exit': 0, 'early_exit': 0}

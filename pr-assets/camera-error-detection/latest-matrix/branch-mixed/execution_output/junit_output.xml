@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-mixed" id="40ff89af-af39-4770-89f7-e677ae24eed8" tests="4" failures="1" errors="0" skipped="0" time="0.12" timestamp="2026-12-09T16:35:45.555+05:30">
+    <testcase name="Checkout" id="315bbae4-9eed-4e7e-a0c9-439e10902586" classname="branch-mixed" kind="test" time="0.02" timestamp="2026-12-09T16:35:45.555+05:30" status="PASS">
+      <kw name="Open" type="setup" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:45.555" endtime="20261209 16:35:45.572" elapsed="0.02">
+        <kw name="Launch App" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:45.556" endtime="20261209 16:35:45.572" elapsed="0.02" />
+      </kw>
+    </testcase>
+    <testcase name="Home" id="853a83b5-55b1-4cd9-b67e-4d6a0d726aed" classname="branch-mixed" kind="test" time="0.02" timestamp="2026-12-09T16:35:45.573+05:30" status="PASS">
+      <kw name="Ready" type="setup" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:45.573" endtime="20261209 16:35:45.590" elapsed="0.02">
+        <kw name="Launch App" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:45.573" endtime="20261209 16:35:45.589" elapsed="0.02" />
+      </kw>
+    </testcase>
+    <testcase name="Suite Teardown" id="c4224517-58f9-4af1-a669-a6781b76c325" classname="branch-mixed" kind="suite_teardown" time="0.08" timestamp="2026-12-09T16:35:46.267+05:30" status="PASS">
+      <kw name="Close" type="setup" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:46.268" endtime="20261209 16:35:46.309" elapsed="0.04">
+        <kw name="Close And Terminate App" device="CheckoutCamera" status="PASS" starttime="20261209 16:35:46.268" endtime="20261209 16:35:46.309" elapsed="0.04" />
+      </kw>
+      <kw name="Close" type="setup" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:46.309" endtime="20261209 16:35:46.350" elapsed="0.04">
+        <kw name="Close And Terminate App" device="HealthyBrowser" status="PASS" starttime="20261209 16:35:46.310" endtime="20261209 16:35:46.349" elapsed="0.04" />
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-detection" classname="branch-mixed" kind="test" time="0" status="FAIL">
+      <failure message="CheckoutCamera | ERR_SESSION | critical | Session expired | The checkout session expired" type="OnScreenError" code="ERR_SESSION" device="CheckoutCamera">CheckoutCamera | ERR_SESSION | critical | Session expired | The checkout session expired</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "main-expired",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.469
+  },
+  {
+    "variant": "branch-expired",
+    "exit": 1,
+    "frames": 2,
+    "elapsed_s": 2.772
+  },
+  {
+    "variant": "main-ready",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.391
+  },
+  {
+    "variant": "branch-ready",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.366
+  }
+]

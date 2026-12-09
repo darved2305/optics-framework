@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main-expired" id="2a084873-ab3c-4782-a6be-1c2a38484202" tests="1" failures="0" errors="0" skipped="0" time="1.03" timestamp="2026-12-09T16:35:33.446+05:30">
+    <testcase name="Checkout" id="9b489109-bf77-4066-bb7a-f335c3259b17" classname="main-expired" kind="test" time="1.03" timestamp="2026-12-09T16:35:33.446+05:30" status="PASS">
+      <kw name="Open checkout" type="setup" status="PASS" starttime="20261209 16:35:33.446" endtime="20261209 16:35:34.477" elapsed="1.03">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:33.447" endtime="20261209 16:35:34.084" elapsed="0.64" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:35:34.084" endtime="20261209 16:35:34.476" elapsed="0.39">
+          <lookup strategy="OCR" time="0.191" />
+          <log>Asserting (assert_elements) elements: ['Session expired'] with rule: any and timeout: 1.999996375059709s</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextDetectionStrategy on '['Session expired']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

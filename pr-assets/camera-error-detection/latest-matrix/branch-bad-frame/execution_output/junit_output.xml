@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="branch-bad-frame" id="9c7b6dc2-8337-49f1-97f1-c63c001db059" tests="2" failures="0" errors="1" skipped="0" time="0.51" timestamp="2026-12-09T16:35:48.914+05:30">
+    <testcase name="Checkout" id="12805d2e-51b0-4601-84c3-c7c8c7788ae6" classname="branch-bad-frame" kind="test" time="0.51" timestamp="2026-12-09T16:35:48.914+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 16:35:48.914" endtime="20261209 16:35:49.421" elapsed="0.51">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:35:48.914" endtime="20261209 16:35:49.421" elapsed="0.51" />
+      </kw>
+    </testcase>
+    <testcase name="on-screen-error-check-incomplete" id="366e5535-0ae0-401b-8a2d-2696537427d1" classname="branch-bad-frame" kind="test" time="0.00" timestamp="2026-12-09T16:35:49.426+05:30" status="ERROR">
+      <error message="Final screen check could not complete. Could not take a screenshot: Image refused: not a PNG, JPEG, GIF, BMP, WebP or TIFF image" type="Error" code="E0303">Final screen check could not complete. Could not take a screenshot: Image refused: not a PNG, JPEG, GIF, BMP, WebP or TIFF image
+Use a PNG or JPEG image.</error>
+    </testcase>
+  </testsuite>
+</testsuites>

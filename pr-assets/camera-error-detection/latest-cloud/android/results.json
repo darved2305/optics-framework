@@ -1,0 +1,85 @@
+[
+  {
+    "variant": "main-expired",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.221
+  },
+  {
+    "variant": "branch-expired",
+    "exit": 1,
+    "frames": 2,
+    "elapsed_s": 2.225
+  },
+  {
+    "variant": "main-ready",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.855
+  },
+  {
+    "variant": "branch-ready",
+    "exit": 0,
+    "frames": 2,
+    "elapsed_s": 2.288
+  },
+  {
+    "exit": 0,
+    "rows": [
+      {
+        "name": "Checkout",
+        "status": "PASS",
+        "diagnostics": []
+      },
+      {
+        "name": "Home",
+        "status": "PASS",
+        "diagnostics": []
+      },
+      {
+        "name": "Suite Teardown",
+        "status": "PASS",
+        "diagnostics": []
+      }
+    ],
+    "end_of_run_ms": 747.63,
+    "variant": "main-mixed",
+    "frames": 1
+  },
+  {
+    "exit": 1,
+    "rows": [
+      {
+        "name": "Checkout",
+        "status": "PASS",
+        "diagnostics": []
+      },
+      {
+        "name": "Home",
+        "status": "PASS",
+        "diagnostics": []
+      },
+      {
+        "name": "Suite Teardown",
+        "status": "PASS",
+        "diagnostics": []
+      },
+      {
+        "name": "on-screen-error-detection",
+        "status": "FAIL",
+        "diagnostics": [
+          {
+            "tag": "failure",
+            "message": "CheckoutCamera | ERR_SESSION | critical | Session expired | The checkout session expired",
+            "type": "OnScreenError",
+            "code": "ERR_SESSION",
+            "device": "CheckoutCamera"
+          }
+        ]
+      }
+    ],
+    "end_of_run_ms": 936.03,
+    "variant": "branch-mixed",
+    "frames": 1
+  }
+]

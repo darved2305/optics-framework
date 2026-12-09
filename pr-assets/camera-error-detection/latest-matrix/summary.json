@@ -1,0 +1,516 @@
+{
+  "medians_ms": {
+    "main": 7.46,
+    "branch": 127.055,
+    "paired_delta_ms": 118.215
+  },
+  "runs": {
+    "main-mixed": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "Suite Teardown",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 575.19,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-33-508317-end_of_run_CheckoutCamera.jpg",
+        "2026-12-09T16-35-33-515745-end_of_run_HealthyBrowser.jpg"
+      ]
+    },
+    "main-capture-off": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 0.85,
+      "frames": 0,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "main-bad-frame": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 8.22,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "main-bad-ocr": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 13.95,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-39-452104-end_of_run.jpg"
+      ]
+    },
+    "main-no-rules": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 16.72,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-41-260203-end_of_run.jpg"
+      ]
+    },
+    "main-no-rules-or-captures": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 0.81,
+      "frames": 0,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "branch-mixed": {
+      "exit": 1,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "Suite Teardown",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "on-screen-error-detection",
+          "status": "FAIL",
+          "diagnostics": [
+            {
+              "tag": "failure",
+              "message": "CheckoutCamera | ERR_SESSION | critical | Session expired | The checkout session expired",
+              "type": "OnScreenError",
+              "code": "ERR_SESSION",
+              "device": "CheckoutCamera"
+            }
+          ]
+        }
+      ],
+      "end_of_run_ms": 677.51,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-45-591033-end_of_run_CheckoutCamera.jpg",
+        "2026-12-09T16-35-45-737511-end_of_run_HealthyBrowser.jpg"
+      ]
+    },
+    "branch-capture-off": {
+      "exit": 1,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "on-screen-error-detection",
+          "status": "FAIL",
+          "diagnostics": [
+            {
+              "tag": "failure",
+              "message": "ERR_SESSION | critical | Session expired | The checkout session expired",
+              "type": "OnScreenError",
+              "code": "ERR_SESSION"
+            }
+          ]
+        }
+      ],
+      "end_of_run_ms": 163.49,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "branch-bad-frame": {
+      "exit": 1,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "on-screen-error-check-incomplete",
+          "status": "ERROR",
+          "diagnostics": [
+            {
+              "tag": "error",
+              "message": "Final screen check could not complete. Could not take a screenshot: Image refused: not a PNG, JPEG, GIF, BMP, WebP or TIFF image",
+              "type": "Error",
+              "code": "E0303"
+            }
+          ]
+        }
+      ],
+      "end_of_run_ms": 4.44,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "branch-bad-ocr": {
+      "exit": 1,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        },
+        {
+          "name": "on-screen-error-check-incomplete",
+          "status": "ERROR",
+          "diagnostics": [
+            {
+              "tag": "error",
+              "message": "Final screen check could not complete. OCR could not read the screenshot: Text detection API request failed: 503 Server Error: OCR unavailable for url: http://127.0.0.1:56831/ocr/detect-text",
+              "type": "Error",
+              "code": "X0401"
+            }
+          ]
+        }
+      ],
+      "end_of_run_ms": 13.84,
+      "frames": 1,
+      "ocr_http_requests": 1,
+      "captures": [
+        "2026-12-09T16-35-50-462135-end_of_run.jpg"
+      ]
+    },
+    "branch-no-rules": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 9.91,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-51-815979-end_of_run.jpg"
+      ]
+    },
+    "branch-no-rules-or-captures": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Checkout",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 0.87,
+      "frames": 0,
+      "ocr_http_requests": 0,
+      "captures": []
+    },
+    "pair-01-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 7.22,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-54-428279-end_of_run.jpg"
+      ]
+    },
+    "pair-01-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 116.33,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-55-612667-end_of_run.jpg"
+      ]
+    },
+    "pair-02-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 130.64,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-56-953088-end_of_run.jpg"
+      ]
+    },
+    "pair-02-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 7.77,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-58-444576-end_of_run.jpg"
+      ]
+    },
+    "pair-03-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 27.14,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-35-59-716206-end_of_run.jpg"
+      ]
+    },
+    "pair-03-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 155.82,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-01-130437-end_of_run.jpg"
+      ]
+    },
+    "pair-04-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 127.82,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-02-629830-end_of_run.jpg"
+      ]
+    },
+    "pair-04-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 7.7,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-04-001116-end_of_run.jpg"
+      ]
+    },
+    "pair-05-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 6.04,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-05-233567-end_of_run.jpg"
+      ]
+    },
+    "pair-05-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 129.81,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-06-656349-end_of_run.jpg"
+      ]
+    },
+    "pair-06-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 126.29,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-08-170427-end_of_run.jpg"
+      ]
+    },
+    "pair-06-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 9.98,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-10-117065-end_of_run.jpg"
+      ]
+    },
+    "pair-07-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 5.82,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-11-521672-end_of_run.jpg"
+      ]
+    },
+    "pair-07-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 120.76,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-12-932287-end_of_run.jpg"
+      ]
+    },
+    "pair-08-branch": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 117.99,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-14-369966-end_of_run.jpg"
+      ]
+    },
+    "pair-08-main": {
+      "exit": 0,
+      "rows": [
+        {
+          "name": "Home",
+          "status": "PASS",
+          "diagnostics": []
+        }
+      ],
+      "end_of_run_ms": 6.6,
+      "frames": 1,
+      "ocr_http_requests": 0,
+      "captures": [
+        "2026-12-09T16-36-15-794034-end_of_run.jpg"
+      ]
+    }
+  }
+}
