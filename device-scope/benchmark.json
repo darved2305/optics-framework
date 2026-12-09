@@ -1,0 +1,66 @@
+[
+  {
+    "pair": 1,
+    "revision": "before",
+    "seconds": 12.262068334035575,
+    "sessions": 32,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 1,
+    "revision": "after",
+    "seconds": 3.6829151249257848,
+    "sessions": 8,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 2,
+    "revision": "after",
+    "seconds": 3.7212865829933435,
+    "sessions": 8,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 2,
+    "revision": "before",
+    "seconds": 12.55822799995076,
+    "sessions": 32,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 3,
+    "revision": "before",
+    "seconds": 12.443219500011764,
+    "sessions": 32,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 3,
+    "revision": "after",
+    "seconds": 3.920985082979314,
+    "sessions": 8,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 4,
+    "revision": "after",
+    "seconds": 3.752664832980372,
+    "sessions": 8,
+    "passed": 8,
+    "exit_code": 0
+  },
+  {
+    "pair": 4,
+    "revision": "before",
+    "seconds": 12.595951082999818,
+    "sessions": 32,
+    "passed": 8,
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="test_unavailable_browser_only_0" id="aeb817c5-6f27-4040-b5a2-99a8b1aee187" tests="9" failures="0" errors="1" skipped="2" time="1.78" timestamp="2026-12-09T12:27:56.552+05:30">
+    <testcase name="Test Setup (Write receipt)" id="223a5c9c-24e2-4cfd-845c-b4b5053226d0" classname="test_unavailable_browser_only_0" kind="setup" time="0.76" timestamp="2026-12-09T12:27:56.552+05:30" status="PASS">
+      <kw name="Open hook" type="setup" device="Hooks" status="PASS" starttime="20261209 12:27:57.239" endtime="20261209 12:27:57.308" elapsed="0.07">
+        <kw name="Launch App" device="Hooks" status="PASS" starttime="20261209 12:27:57.240" endtime="20261209 12:27:57.284" elapsed="0.04" />
+        <kw name="Press Element" device="Hooks" status="PASS" starttime="20261209 12:27:57.284" endtime="20261209 12:27:57.308" elapsed="0.02">
+          <lookup strategy="Text" time="0.005" />
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Write receipt" id="ba980f74-9fdf-4331-8316-2128de65b993" classname="test_unavailable_browser_only_0" kind="test" time="0.05" timestamp="2026-12-09T12:27:57.309+05:30" status="PASS">
+      <kw name="Write" type="setup" device="Primary" status="PASS" starttime="20261209 12:27:57.309" endtime="20261209 12:27:57.357" elapsed="0.05">
+        <kw name="Launch App" device="Primary" status="PASS" starttime="20261209 12:27:57.309" endtime="20261209 12:27:57.322" elapsed="0.01" />
+        <kw name="Press Element" device="Primary" status="PASS" starttime="20261209 12:27:57.323" endtime="20261209 12:27:57.353" elapsed="0.03">
+          <lookup strategy="Text" time="0.006" />
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="Primary" status="PASS" starttime="20261209 12:27:57.353" endtime="20261209 12:27:57.356" elapsed="0.00">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Write receipt)" id="b3b8b4d1-060b-4309-9b72-7a1348bd4923" classname="test_unavailable_browser_only_0" kind="teardown" time="0.00" timestamp="2026-12-09T12:27:57.357+05:30" status="PASS">
+      <kw name="Verify hook" type="setup" device="Hooks" status="PASS" starttime="20261209 12:27:57.357" endtime="20261209 12:27:57.360" elapsed="0.00">
+        <kw name="Assert Presence" device="Hooks" status="PASS" starttime="20261209 12:27:57.357" endtime="20261209 12:27:57.360" elapsed="0.00">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Use backup)" id="9d04700f-de1c-474e-be97-e272a294ef01" classname="test_unavailable_browser_only_0" kind="setup" time="0.00" timestamp="2026-12-09T12:27:57.361+05:30" status="ERROR">
+      <kw name="Open hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Launch App" device="Hooks" status="NOT_RUN" />
+        <kw name="Press Element" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <error message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" type="Error" code="E0102" device="Backup">Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;
+Make sure that the device and its driver server are on and that you can reach them. Run 'optics doctor' to examine the setup.
+Device: Backup</error>
+    </testcase>
+    <testcase name="Use backup" classname="test_unavailable_browser_only_0" kind="test" time="0" status="NOT_RUN">
+      <kw name="Check" type="setup" device="Backup" status="NOT_RUN">
+        <kw name="Launch App" device="Backup" status="NOT_RUN" />
+        <kw name="Assert Presence" device="Backup" status="NOT_RUN" />
+      </kw>
+      <skipped message="Setup failed: Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Teardown (Use backup)" classname="test_unavailable_browser_only_0" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="Verify hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Assert Presence" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <skipped message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Setup (Check fresh browser)" id="f8d63fb5-8018-40c2-8a11-6472b729f304" classname="test_unavailable_browser_only_0" kind="setup" time="0.95" timestamp="2026-12-09T12:27:57.362+05:30" status="PASS">
+      <kw name="Open hook" type="setup" device="Hooks" status="PASS" starttime="20261209 12:27:58.246" endtime="20261209 12:27:58.308" elapsed="0.06">
+        <kw name="Launch App" device="Hooks" status="PASS" starttime="20261209 12:27:58.247" endtime="20261209 12:27:58.281" elapsed="0.03" />
+        <kw name="Press Element" device="Hooks" status="PASS" starttime="20261209 12:27:58.281" endtime="20261209 12:27:58.308" elapsed="0.03">
+          <lookup strategy="Text" time="0.005" />
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Check fresh browser" id="f48abab9-6b21-4011-8b91-e512a756de41" classname="test_unavailable_browser_only_0" kind="test" time="0.02" timestamp="2026-12-09T12:27:58.309+05:30" status="PASS">
+      <kw name="Check" type="setup" device="Primary" status="PASS" starttime="20261209 12:27:58.309" endtime="20261209 12:27:58.333" elapsed="0.02">
+        <kw name="Launch App" device="Primary" status="PASS" starttime="20261209 12:27:58.309" endtime="20261209 12:27:58.326" elapsed="0.02" />
+        <kw name="Assert Presence" device="Primary" status="PASS" starttime="20261209 12:27:58.326" endtime="20261209 12:27:58.332" elapsed="0.01">
+          <lookup strategy="Text" time="0.005" />
+          <log>Asserting (assert_elements) elements: ['css=#empty:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#empty:not([hidden])']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Check fresh browser)" id="310216cc-22da-4b9f-bbd4-09559f01f5aa" classname="test_unavailable_browser_only_0" kind="teardown" time="0.00" timestamp="2026-12-09T12:27:58.333+05:30" status="PASS">
+      <kw name="Verify hook" type="setup" device="Hooks" status="PASS" starttime="20261209 12:27:58.333" endtime="20261209 12:27:58.337" elapsed="0.00">
+        <kw name="Assert Presence" device="Hooks" status="PASS" starttime="20261209 12:27:58.333" endtime="20261209 12:27:58.337" elapsed="0.00">
+          <lookup strategy="Text" time="0.003" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

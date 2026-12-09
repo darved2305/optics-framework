@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="test_unavailable_browser_only_0" id="70a5f954-a345-40c2-878f-87a3078e56f8" tests="9" failures="0" errors="3" skipped="6" time="0.96" timestamp="2026-12-09T12:23:45.573+05:30">
+    <testcase name="Test Setup (Write receipt)" id="b920a6c7-366f-4a34-8000-62d21ae15901" classname="test_unavailable_browser_only_0" kind="setup" time="0.28" timestamp="2026-12-09T12:23:45.573+05:30" status="ERROR">
+      <kw name="Open hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Launch App" device="Hooks" status="NOT_RUN" />
+        <kw name="Press Element" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <error message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" type="Error" code="E0102">Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;
+Make sure that the device and its driver server are on and that you can reach them. Run 'optics doctor' to examine the setup.</error>
+    </testcase>
+    <testcase name="Write receipt" classname="test_unavailable_browser_only_0" kind="test" time="0" status="NOT_RUN">
+      <kw name="Write" type="setup" device="Primary" status="NOT_RUN">
+        <kw name="Launch App" device="Primary" status="NOT_RUN" />
+        <kw name="Press Element" device="Primary" status="NOT_RUN" />
+        <kw name="Assert Presence" device="Primary" status="NOT_RUN" />
+      </kw>
+      <skipped message="Setup failed: Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Teardown (Write receipt)" classname="test_unavailable_browser_only_0" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="Verify hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Assert Presence" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <skipped message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Setup (Use backup)" id="5e4e462f-738d-40f5-a1cf-9e77f08e228a" classname="test_unavailable_browser_only_0" kind="setup" time="0.34" timestamp="2026-12-09T12:23:45.850+05:30" status="ERROR">
+      <kw name="Open hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Launch App" device="Hooks" status="NOT_RUN" />
+        <kw name="Press Element" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <error message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" type="Error" code="E0102">Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;
+Make sure that the device and its driver server are on and that you can reach them. Run 'optics doctor' to examine the setup.</error>
+    </testcase>
+    <testcase name="Use backup" classname="test_unavailable_browser_only_0" kind="test" time="0" status="NOT_RUN">
+      <kw name="Check" type="setup" device="Backup" status="NOT_RUN">
+        <kw name="Launch App" device="Backup" status="NOT_RUN" />
+        <kw name="Assert Presence" device="Backup" status="NOT_RUN" />
+      </kw>
+      <skipped message="Setup failed: Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Teardown (Use backup)" classname="test_unavailable_browser_only_0" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="Verify hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Assert Presence" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <skipped message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Setup (Check fresh browser)" id="06161385-7642-437b-b954-aa86a1bf0c83" classname="test_unavailable_browser_only_0" kind="setup" time="0.34" timestamp="2026-12-09T12:23:46.190+05:30" status="ERROR">
+      <kw name="Open hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Launch App" device="Hooks" status="NOT_RUN" />
+        <kw name="Press Element" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <error message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" type="Error" code="E0102">Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;
+Make sure that the device and its driver server are on and that you can reach them. Run 'optics doctor' to examine the setup.</error>
+    </testcase>
+    <testcase name="Check fresh browser" classname="test_unavailable_browser_only_0" kind="test" time="0" status="NOT_RUN">
+      <kw name="Check" type="setup" device="Primary" status="NOT_RUN">
+        <kw name="Launch App" device="Primary" status="NOT_RUN" />
+        <kw name="Assert Presence" device="Primary" status="NOT_RUN" />
+      </kw>
+      <skipped message="Setup failed: Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+    <testcase name="Test Teardown (Check fresh browser)" classname="test_unavailable_browser_only_0" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="Verify hook" type="setup" device="Hooks" status="NOT_RUN">
+        <kw name="Assert Presence" device="Hooks" status="NOT_RUN" />
+      </kw>
+      <skipped message="Could not create an isolated browser on device Backup: &lt;!DOCTYPE HTML&gt;" />
+    </testcase>
+  </testsuite>
+</testsuites>
