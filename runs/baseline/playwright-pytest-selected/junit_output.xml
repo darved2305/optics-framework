@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-pytest-selected" id="75cd1fb3-8a15-4776-8bd2-e7124223490a" tests="3" failures="1" errors="0" skipped="0" time="0.63" timestamp="2026-12-09T11:34:31.589+05:30">
+    <testcase name="Test Setup (Broken checkout)" id="5d319fd3-b4cb-4bc9-9b73-9093b455e1ef" classname="playwright-pytest-selected" kind="setup" time="0.48" timestamp="2026-12-09T11:34:31.589+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="7c1b7538-d189-4eae-bbd7-f4af678aeea2" classname="playwright-pytest-selected" kind="test" time="0.10" timestamp="2026-12-09T11:34:32.071+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" code="E0201">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.008" />
+        </kw>
+        <kw name="Assert Presence" status="FAIL" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="535bbc02-18f3-4226-a217-b8cb067d6467" classname="playwright-pytest-selected" kind="teardown" time="0.05" timestamp="2026-12-09T11:34:32.175+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

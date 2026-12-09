@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-test_runner-full" id="d7169c6c-798b-4620-886a-7d6277e91d4a" tests="6" failures="0" errors="0" skipped="0" time="1.18" timestamp="2026-12-09T11:34:22.092+05:30">
+    <testcase name="Test Setup (Place order)" id="3561b23b-9cf7-46fc-be3b-cafed67cd10c" classname="playwright-test_runner-full" kind="setup" time="0.77" timestamp="2026-12-09T11:34:22.092+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 11:34:22.092" endtime="20261209 11:34:22.866" elapsed="0.77">
+        <kw name="Launch App" status="PASS" starttime="20261209 11:34:22.092" endtime="20261209 11:34:22.865" elapsed="0.77" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="21fb2eb8-18e7-4ea6-ac66-4e53bbd361ca" classname="playwright-test_runner-full" kind="test" time="0.19" timestamp="2026-12-09T11:34:22.866+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS" starttime="20261209 11:34:22.866" endtime="20261209 11:34:23.059" elapsed="0.19">
+        <kw name="Press Element" status="PASS" starttime="20261209 11:34:22.866" endtime="20261209 11:34:22.997" elapsed="0.13">
+          <lookup strategy="Text" time="0.008" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" status="PASS" starttime="20261209 11:34:22.997" endtime="20261209 11:34:23.059" elapsed="0.06">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="397e49a8-e1ac-4d66-b512-093afc1f8c19" classname="playwright-test_runner-full" kind="teardown" time="0.03" timestamp="2026-12-09T11:34:23.059+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS" starttime="20261209 11:34:23.059" endtime="20261209 11:34:23.092" elapsed="0.03">
+        <kw name="Assert Presence" status="PASS" starttime="20261209 11:34:23.059" endtime="20261209 11:34:23.092" elapsed="0.03">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" id="6021744b-d079-4511-907c-ed2183cd2acf" classname="playwright-test_runner-full" kind="setup" time="0.01" timestamp="2026-12-09T11:34:23.092+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 11:34:23.092" endtime="20261209 11:34:23.100" elapsed="0.01">
+        <kw name="Launch App" status="PASS" starttime="20261209 11:34:23.092" endtime="20261209 11:34:23.100" elapsed="0.01" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="3ad9ae1e-149f-4016-a49b-a84e613250a7" classname="playwright-test_runner-full" kind="test" time="0.13" timestamp="2026-12-09T11:34:23.100+05:30" status="PASS">
+      <kw name="Broken" type="setup" status="PASS" starttime="20261209 11:34:23.100" endtime="20261209 11:34:23.226" elapsed="0.13">
+        <kw name="Launch App" status="PASS" starttime="20261209 11:34:23.100" endtime="20261209 11:34:23.107" elapsed="0.01" />
+        <kw name="Press Element" status="PASS" starttime="20261209 11:34:23.107" endtime="20261209 11:34:23.196" elapsed="0.09">
+          <lookup strategy="Text" time="0.006" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" status="PASS" starttime="20261209 11:34:23.196" endtime="20261209 11:34:23.226" elapsed="0.03">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="5414163f-4c10-480f-bb06-2f5467377924" classname="playwright-test_runner-full" kind="teardown" time="0.05" timestamp="2026-12-09T11:34:23.227+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS" starttime="20261209 11:34:23.227" endtime="20261209 11:34:23.276" elapsed="0.05">
+        <kw name="Assert Presence" status="PASS" starttime="20261209 11:34:23.227" endtime="20261209 11:34:23.276" elapsed="0.05">
+          <lookup strategy="Text" time="0.000" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

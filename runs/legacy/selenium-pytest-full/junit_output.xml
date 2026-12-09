@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="selenium-pytest-full" id="f6e1cf85-b02f-434f-952e-c70eecd39390" tests="6" failures="0" errors="0" skipped="0" time="0.75" timestamp="2026-12-09T11:39:33.547+05:30">
+    <testcase name="Test Setup (Place order)" id="05fdcbe2-964c-4ba6-ada2-904824df8eb3" classname="selenium-pytest-full" kind="setup" time="0.34" timestamp="2026-12-09T11:39:33.547+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="d8fc7930-6d65-484a-9cf8-2e03a57b0b81" classname="selenium-pytest-full" kind="test" time="0.16" timestamp="2026-12-09T11:39:33.901+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.003" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="3e9ef6bc-3208-4e14-a5b6-3e6526468d59" classname="selenium-pytest-full" kind="teardown" time="0.07" timestamp="2026-12-09T11:39:34.066+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" id="e17020bf-cf2a-4d24-9b58-b7af594412cf" classname="selenium-pytest-full" kind="setup" time="0.01" timestamp="2026-12-09T11:39:34.135+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="f966ea1c-dc20-46e6-8810-06a73e43ef42" classname="selenium-pytest-full" kind="test" time="0.14" timestamp="2026-12-09T11:39:34.146+05:30" status="PASS">
+      <kw name="Broken" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="a2e7ed2c-2a85-4b7a-8191-2f13162d1391" classname="selenium-pytest-full" kind="teardown" time="0.03" timestamp="2026-12-09T11:39:34.287+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

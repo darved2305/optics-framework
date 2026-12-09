@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-pytest-full" id="498b1ca3-aa6a-4426-bb08-6a4ccedd1f9a" tests="6" failures="1" errors="0" skipped="0" time="1.12" timestamp="2026-12-09T11:46:38.587+05:30">
+    <testcase name="Test Setup (Place order)" id="7d574684-5509-4c21-81bc-58035bf28fa0" classname="playwright-pytest-full" kind="setup" time="0.59" timestamp="2026-12-09T11:46:38.587+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="38d4e50c-95c1-425c-bbf9-e5fd4660277b" classname="playwright-pytest-full" kind="test" time="0.19" timestamp="2026-12-09T11:46:39.180+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.010" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="103d4290-7e28-49c7-ae7f-dc536cf03ee5" classname="playwright-pytest-full" kind="teardown" time="0.03" timestamp="2026-12-09T11:46:39.374+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" id="80cff0c5-38f3-4ad6-82a8-b477c2296fc9" classname="playwright-pytest-full" kind="setup" time="0.10" timestamp="2026-12-09T11:46:39.404+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="1d810cb6-aca4-4e00-b157-734789ccfed9" classname="playwright-pytest-full" kind="test" time="0.14" timestamp="2026-12-09T11:46:39.501+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" code="E0201">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.007" />
+        </kw>
+        <kw name="Assert Presence" status="FAIL" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="63f49143-6379-43f0-8e61-558bfa16669c" classname="playwright-pytest-full" kind="teardown" time="0.07" timestamp="2026-12-09T11:46:40.290+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

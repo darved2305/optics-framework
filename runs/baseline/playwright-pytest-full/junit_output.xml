@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-pytest-full" id="7a8d6977-5653-42e4-ac9e-cb6c8555b9f9" tests="6" failures="0" errors="0" skipped="0" time="0.91" timestamp="2026-12-09T11:34:30.027+05:30">
+    <testcase name="Test Setup (Place order)" id="f29d8039-46b2-4ad2-a13c-88632ea06fd6" classname="playwright-pytest-full" kind="setup" time="0.50" timestamp="2026-12-09T11:34:30.027+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="1be23d28-1493-4b76-9af2-56800c13cb87" classname="playwright-pytest-full" kind="test" time="0.17" timestamp="2026-12-09T11:34:30.535+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.008" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="fab6c6c8-e321-4bfb-9f89-a3464921b494" classname="playwright-pytest-full" kind="teardown" time="0.04" timestamp="2026-12-09T11:34:30.708+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" id="d2f302fb-0f80-4ac0-9930-5b6e8c5aef88" classname="playwright-pytest-full" kind="setup" time="0.01" timestamp="2026-12-09T11:34:30.745+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="d1289a68-7cfb-4386-ade8-122a821e2523" classname="playwright-pytest-full" kind="test" time="0.14" timestamp="2026-12-09T11:34:30.753+05:30" status="PASS">
+      <kw name="Broken" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.006" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="950e7b9d-9440-4e6e-9174-e35b8728af88" classname="playwright-pytest-full" kind="teardown" time="0.05" timestamp="2026-12-09T11:34:30.897+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="selenium-test_runner-full on ChromeA" id="ChromeA" device="ChromeA" tests="12" failures="2" errors="0" skipped="0" time="2.61" timestamp="2026-12-09T11:40:06.513+05:30">
+    <testcase name="Test Setup (Broken checkout) [run 1]" id="cf7405e4-1761-46f3-8eea-5f3e608f3dde" classname="selenium-test_runner-full on ChromeA" kind="setup" time="0.44" timestamp="2026-12-09T11:40:06.513+05:30" logical_case="Broken checkout" repeat_index="1" status="PASS">
+      <kw name="Open" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:06.914" endtime="20261209 11:40:06.953" elapsed="0.04">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:06.914" endtime="20261209 11:40:06.949" elapsed="0.03" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout [run 1]" id="6a4cc472-c600-46b9-b252-1a4f4850d026" classname="selenium-test_runner-full on ChromeA" kind="test" time="0.11" timestamp="2026-12-09T11:40:06.957+05:30" logical_case="Broken checkout" repeat_index="1" status="FAIL">
+      <kw name="Broken" type="setup" device="ChromeA" status="FAIL" starttime="20261209 11:40:06.958" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:07.069" elapsed="0.11">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:06.958" endtime="20261209 11:40:06.972" elapsed="0.01" />
+        <kw name="Press Element" device="ChromeA" status="PASS" starttime="20261209 11:40:06.975" endtime="20261209 11:40:07.057" elapsed="0.08">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeA" status="FAIL" starttime="20261209 11:40:07.058" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:07.064" elapsed="0.01">
+          <lookup strategy="Text" time="0.004" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>'css=#receipt:not([hidden])' is not on the screen.</log>
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201" device="ChromeA">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.
+Device: ChromeA</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout) [run 1]" id="3b37cff9-3ca5-47c0-98be-eb0eb8f77b36" classname="selenium-test_runner-full on ChromeA" kind="teardown" time="0.07" timestamp="2026-12-09T11:40:07.136+05:30" logical_case="Broken checkout" repeat_index="1" status="PASS">
+      <kw name="After" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:07.136" endtime="20261209 11:40:07.209" elapsed="0.07">
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:07.136" endtime="20261209 11:40:07.208" elapsed="0.07">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Place order) [run 2]" id="9ed59648-7e3f-49b5-9a36-6bfef04d0671" classname="selenium-test_runner-full on ChromeA" kind="setup" time="0.49" timestamp="2026-12-09T11:40:07.211+05:30" logical_case="Place order" repeat_index="2" status="PASS">
+      <kw name="Open" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:07.672" endtime="20261209 11:40:07.705" elapsed="0.03">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:07.672" endtime="20261209 11:40:07.702" elapsed="0.03" />
+      </kw>
+    </testcase>
+    <testcase name="Place order [run 2]" id="81f17aec-f13b-4db4-a043-590dfe551594" classname="selenium-test_runner-full on ChromeA" kind="test" time="0.14" timestamp="2026-12-09T11:40:07.711+05:30" logical_case="Place order" repeat_index="2" status="PASS">
+      <kw name="Healthy" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:07.711" endtime="20261209 11:40:07.850" elapsed="0.14">
+        <kw name="Press Element" device="ChromeA" status="PASS" starttime="20261209 11:40:07.712" endtime="20261209 11:40:07.785" elapsed="0.07">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:07.786" endtime="20261209 11:40:07.848" elapsed="0.06">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order) [run 2]" id="8129da70-5e7c-46b3-84b0-4a889664f9c4" classname="selenium-test_runner-full on ChromeA" kind="teardown" time="0.05" timestamp="2026-12-09T11:40:07.850+05:30" logical_case="Place order" repeat_index="2" status="PASS">
+      <kw name="After" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:07.850" endtime="20261209 11:40:07.899" elapsed="0.05">
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:07.850" endtime="20261209 11:40:07.898" elapsed="0.05">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Place order) [run 3]" id="4e8faff6-ef14-4f46-bae6-034ba1730e63" classname="selenium-test_runner-full on ChromeA" kind="setup" time="0.47" timestamp="2026-12-09T11:40:07.901+05:30" logical_case="Place order" repeat_index="3" status="PASS">
+      <kw name="Open" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:08.329" endtime="20261209 11:40:08.373" elapsed="0.04">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:08.330" endtime="20261209 11:40:08.367" elapsed="0.04" />
+      </kw>
+    </testcase>
+    <testcase name="Place order [run 3]" id="08ae38c9-a6a5-4117-b1a0-2b2940c4c236" classname="selenium-test_runner-full on ChromeA" kind="test" time="0.13" timestamp="2026-12-09T11:40:08.377+05:30" logical_case="Place order" repeat_index="3" status="PASS">
+      <kw name="Healthy" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:08.378" endtime="20261209 11:40:08.506" elapsed="0.13">
+        <kw name="Press Element" device="ChromeA" status="PASS" starttime="20261209 11:40:08.378" endtime="20261209 11:40:08.440" elapsed="0.06">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:08.442" endtime="20261209 11:40:08.505" elapsed="0.06">
+          <lookup strategy="Text" time="0.003" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order) [run 3]" id="ab5d9c1d-9f52-4e9c-9a4e-d45cb33b86a8" classname="selenium-test_runner-full on ChromeA" kind="teardown" time="0.05" timestamp="2026-12-09T11:40:08.506+05:30" logical_case="Place order" repeat_index="3" status="PASS">
+      <kw name="After" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:08.507" endtime="20261209 11:40:08.556" elapsed="0.05">
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:08.507" endtime="20261209 11:40:08.555" elapsed="0.05">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout) [run 4]" id="865dbae7-6dc1-401a-8aa8-7d92f4211274" classname="selenium-test_runner-full on ChromeA" kind="setup" time="0.53" timestamp="2026-12-09T11:40:08.557+05:30" logical_case="Broken checkout" repeat_index="4" status="PASS">
+      <kw name="Open" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:09.034" endtime="20261209 11:40:09.085" elapsed="0.05">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:09.034" endtime="20261209 11:40:09.075" elapsed="0.04" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout [run 4]" id="776355bc-f8ff-4fc8-be38-0284d6c92c8b" classname="selenium-test_runner-full on ChromeA" kind="test" time="0.08" timestamp="2026-12-09T11:40:09.089+05:30" logical_case="Broken checkout" repeat_index="4" status="FAIL">
+      <kw name="Broken" type="setup" device="ChromeA" status="FAIL" starttime="20261209 11:40:09.089" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:09.169" elapsed="0.08">
+        <kw name="Launch App" device="ChromeA" status="PASS" starttime="20261209 11:40:09.089" endtime="20261209 11:40:09.099" elapsed="0.01" />
+        <kw name="Press Element" device="ChromeA" status="PASS" starttime="20261209 11:40:09.101" endtime="20261209 11:40:09.155" elapsed="0.05">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeA" status="FAIL" starttime="20261209 11:40:09.157" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:09.162" elapsed="0.01">
+          <lookup strategy="Text" time="0.004" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>'css=#receipt:not([hidden])' is not on the screen.</log>
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201" device="ChromeA">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.
+Device: ChromeA</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout) [run 4]" id="952a4026-220d-4a85-81fb-c75ff02e1268" classname="selenium-test_runner-full on ChromeA" kind="teardown" time="0.05" timestamp="2026-12-09T11:40:09.217+05:30" logical_case="Broken checkout" repeat_index="4" status="PASS">
+      <kw name="After" type="setup" device="ChromeA" status="PASS" starttime="20261209 11:40:09.217" endtime="20261209 11:40:09.270" elapsed="0.05">
+        <kw name="Assert Presence" device="ChromeA" status="PASS" starttime="20261209 11:40:09.218" endtime="20261209 11:40:09.269" elapsed="0.05">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+  <testsuite name="selenium-test_runner-full on ChromeB" id="ChromeB" device="ChromeB" tests="12" failures="2" errors="0" skipped="0" time="2.63" timestamp="2026-12-09T11:40:06.512+05:30">
+    <testcase name="Test Setup (Place order) [run 1]" id="18e76e06-ec90-48a8-92dd-ede92f326a36" classname="selenium-test_runner-full on ChromeB" kind="setup" time="0.46" timestamp="2026-12-09T11:40:06.512+05:30" logical_case="Place order" repeat_index="1" status="PASS">
+      <kw name="Open" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:06.914" endtime="20261209 11:40:06.967" elapsed="0.05">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:06.914" endtime="20261209 11:40:06.954" elapsed="0.04" />
+      </kw>
+    </testcase>
+    <testcase name="Place order [run 1]" id="a14e02e0-c177-492f-8399-62262274c734" classname="selenium-test_runner-full on ChromeB" kind="test" time="0.15" timestamp="2026-12-09T11:40:06.971+05:30" logical_case="Place order" repeat_index="1" status="PASS">
+      <kw name="Healthy" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:06.971" endtime="20261209 11:40:07.123" elapsed="0.15">
+        <kw name="Press Element" device="ChromeB" status="PASS" starttime="20261209 11:40:06.972" endtime="20261209 11:40:07.055" elapsed="0.08">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:07.057" endtime="20261209 11:40:07.121" elapsed="0.06">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order) [run 1]" id="627633a7-6554-4dd8-92e8-af17f1048dfd" classname="selenium-test_runner-full on ChromeB" kind="teardown" time="0.07" timestamp="2026-12-09T11:40:07.123+05:30" logical_case="Place order" repeat_index="1" status="PASS">
+      <kw name="After" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:07.123" endtime="20261209 11:40:07.190" elapsed="0.07">
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:07.123" endtime="20261209 11:40:07.189" elapsed="0.07">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout) [run 2]" id="cb54652b-e706-467e-ad0e-252c2b61473a" classname="selenium-test_runner-full on ChromeB" kind="setup" time="0.51" timestamp="2026-12-09T11:40:07.193+05:30" logical_case="Broken checkout" repeat_index="2" status="PASS">
+      <kw name="Open" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:07.670" endtime="20261209 11:40:07.705" elapsed="0.04">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:07.671" endtime="20261209 11:40:07.702" elapsed="0.03" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout [run 2]" id="071eb3b4-202a-4b01-967e-aac97470d15a" classname="selenium-test_runner-full on ChromeB" kind="test" time="0.12" timestamp="2026-12-09T11:40:07.711+05:30" logical_case="Broken checkout" repeat_index="2" status="FAIL">
+      <kw name="Broken" type="setup" device="ChromeB" status="FAIL" starttime="20261209 11:40:07.711" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:07.827" elapsed="0.12">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:07.712" endtime="20261209 11:40:07.723" elapsed="0.01" />
+        <kw name="Press Element" device="ChromeB" status="PASS" starttime="20261209 11:40:07.727" endtime="20261209 11:40:07.814" elapsed="0.09">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeB" status="FAIL" starttime="20261209 11:40:07.816" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:07.821" elapsed="0.01">
+          <lookup strategy="Text" time="0.004" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>'css=#receipt:not([hidden])' is not on the screen.</log>
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201" device="ChromeB">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.
+Device: ChromeB</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout) [run 2]" id="9a3624ae-ddb0-48cd-9e6e-fb15aefdf907" classname="selenium-test_runner-full on ChromeB" kind="teardown" time="0.07" timestamp="2026-12-09T11:40:07.876+05:30" logical_case="Broken checkout" repeat_index="2" status="PASS">
+      <kw name="After" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:07.876" endtime="20261209 11:40:07.947" elapsed="0.07">
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:07.876" endtime="20261209 11:40:07.946" elapsed="0.07">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout) [run 3]" id="906a590f-61fc-4352-b7df-754a8b636a98" classname="selenium-test_runner-full on ChromeB" kind="setup" time="0.44" timestamp="2026-12-09T11:40:07.949+05:30" logical_case="Broken checkout" repeat_index="3" status="PASS">
+      <kw name="Open" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:08.356" endtime="20261209 11:40:08.391" elapsed="0.04">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:08.356" endtime="20261209 11:40:08.389" elapsed="0.03" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout [run 3]" id="72f0bd5b-9175-4875-ab04-ddfed3d389dd" classname="selenium-test_runner-full on ChromeB" kind="test" time="0.10" timestamp="2026-12-09T11:40:08.395+05:30" logical_case="Broken checkout" repeat_index="3" status="FAIL">
+      <kw name="Broken" type="setup" device="ChromeB" status="FAIL" starttime="20261209 11:40:08.395" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:08.494" elapsed="0.10">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:08.395" endtime="20261209 11:40:08.408" elapsed="0.01" />
+        <kw name="Press Element" device="ChromeB" status="PASS" starttime="20261209 11:40:08.412" endtime="20261209 11:40:08.481" elapsed="0.07">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeB" status="FAIL" starttime="20261209 11:40:08.482" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:40:08.487" elapsed="0.00">
+          <lookup strategy="Text" time="0.003" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>'css=#receipt:not([hidden])' is not on the screen.</log>
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201" device="ChromeB">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.
+Device: ChromeB</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout) [run 3]" id="e55b7f5e-6d66-4f5a-b54c-d65ededaeeef" classname="selenium-test_runner-full on ChromeB" kind="teardown" time="0.05" timestamp="2026-12-09T11:40:08.541+05:30" logical_case="Broken checkout" repeat_index="3" status="PASS">
+      <kw name="After" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:08.542" endtime="20261209 11:40:08.595" elapsed="0.05">
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:08.542" endtime="20261209 11:40:08.594" elapsed="0.05">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Place order) [run 4]" id="79767927-2e3e-4d75-aa71-bfe9d9a56cfb" classname="selenium-test_runner-full on ChromeB" kind="setup" time="0.48" timestamp="2026-12-09T11:40:08.597+05:30" logical_case="Place order" repeat_index="4" status="PASS">
+      <kw name="Open" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:09.034" endtime="20261209 11:40:09.078" elapsed="0.04">
+        <kw name="Launch App" device="ChromeB" status="PASS" starttime="20261209 11:40:09.035" endtime="20261209 11:40:09.070" elapsed="0.04" />
+      </kw>
+    </testcase>
+    <testcase name="Place order [run 4]" id="6ca1b4db-e795-4ed4-bcba-46addc649472" classname="selenium-test_runner-full on ChromeB" kind="test" time="0.13" timestamp="2026-12-09T11:40:09.089+05:30" logical_case="Place order" repeat_index="4" status="PASS">
+      <kw name="Healthy" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:09.089" endtime="20261209 11:40:09.222" elapsed="0.13">
+        <kw name="Press Element" device="ChromeB" status="PASS" starttime="20261209 11:40:09.089" endtime="20261209 11:40:09.161" elapsed="0.07">
+          <lookup strategy="Text" time="0.003" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:09.162" endtime="20261209 11:40:09.220" elapsed="0.06">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order) [run 4]" id="6437759f-0294-40f9-94b7-680b9d22d9c6" classname="selenium-test_runner-full on ChromeB" kind="teardown" time="0.05" timestamp="2026-12-09T11:40:09.222+05:30" logical_case="Place order" repeat_index="4" status="PASS">
+      <kw name="After" type="setup" device="ChromeB" status="PASS" starttime="20261209 11:40:09.222" endtime="20261209 11:40:09.270" elapsed="0.05">
+        <kw name="Assert Presence" device="ChromeB" status="PASS" starttime="20261209 11:40:09.222" endtime="20261209 11:40:09.269" elapsed="0.05">
+          <lookup strategy="Text" time="0.001" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-test_runner-selected" id="b64e4b7a-0503-4996-881e-d2d4b0c2933d" tests="3" failures="1" errors="0" skipped="0" time="1.17" timestamp="2026-12-09T11:34:23.865+05:30">
+    <testcase name="Test Setup (Broken checkout)" id="911c2e90-16f1-4f1c-ba4c-112ca7504a97" classname="playwright-test_runner-selected" kind="setup" time="0.48" timestamp="2026-12-09T11:34:23.865+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS" starttime="20261209 11:34:23.865" endtime="20261209 11:34:24.346" elapsed="0.48">
+        <kw name="Launch App" status="PASS" starttime="20261209 11:34:23.865" endtime="20261209 11:34:24.346" elapsed="0.48" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="9297ae22-201d-4603-a942-6274287af6f0" classname="playwright-test_runner-selected" kind="test" time="0.64" timestamp="2026-12-09T11:34:24.347+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" starttime="20261209 11:34:24.347" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:34:24.983" elapsed="0.64">
+        <kw name="Launch App" status="PASS" starttime="20261209 11:34:24.347" endtime="20261209 11:34:24.356" elapsed="0.01" />
+        <kw name="Press Element" status="PASS" starttime="20261209 11:34:24.356" endtime="20261209 11:34:24.446" elapsed="0.09">
+          <lookup strategy="Text" time="0.008" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Presence" status="FAIL" starttime="20261209 11:34:24.446" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201" endtime="20261209 11:34:24.449" elapsed="0.00">
+          <lookup strategy="Text" time="0.002" />
+          <log>Asserting (assert_elements) elements: ['css=#receipt:not([hidden])'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>Trying TextElementStrategy on '['css=#receipt:not([hidden])']' ... FAIL (error: Elements not found.)</log>
+          <log>'css=#receipt:not([hidden])' is not on the screen.</log>
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="139d9d17-bc9a-442a-b26e-d278ec0709bc" classname="playwright-test_runner-selected" kind="teardown" time="0.05" timestamp="2026-12-09T11:34:25.533+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS" starttime="20261209 11:34:25.534" endtime="20261209 11:34:25.582" elapsed="0.05">
+        <kw name="Assert Presence" status="PASS" starttime="20261209 11:34:25.534" endtime="20261209 11:34:25.582" elapsed="0.05">
+          <lookup strategy="Text" time="0.004" />
+          <log>Asserting (assert_elements) elements: ['css=#checkout'] with rule: any and timeout: 0.0s</log>
+          <log>Trying TextElementStrategy on '['css=#checkout']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

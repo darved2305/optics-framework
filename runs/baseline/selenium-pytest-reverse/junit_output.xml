@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="selenium-pytest-reverse" id="1a7a6e51-514e-463b-8617-f2bdad8dd3bc" tests="6" failures="1" errors="0" skipped="0" time="0.59" timestamp="2026-12-09T11:35:22.302+05:30">
+    <testcase name="Test Setup (Broken checkout)" id="63df389d-6538-4bde-bedf-ef0dcd8a20a3" classname="selenium-pytest-reverse" kind="setup" time="0.30" timestamp="2026-12-09T11:35:22.302+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="2248e1d4-a1e5-48e9-bdce-26d3049c9700" classname="selenium-pytest-reverse" kind="test" time="0.08" timestamp="2026-12-09T11:35:22.606+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" code="E0201">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.003" />
+        </kw>
+        <kw name="Assert Presence" status="FAIL" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201">
+          <lookup strategy="Text" time="0.003" />
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="4a36c3e8-7db0-46fa-a33c-501df26aa38e" classname="selenium-pytest-reverse" kind="teardown" time="0.06" timestamp="2026-12-09T11:35:22.691+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Place order)" id="03bee852-e3af-4b1b-aba0-0f9a6ecfc29c" classname="selenium-pytest-reverse" kind="setup" time="0.01" timestamp="2026-12-09T11:35:22.749+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="d5873ce6-6f5a-4131-bb9d-a6366006ea56" classname="selenium-pytest-reverse" kind="test" time="0.09" timestamp="2026-12-09T11:35:22.758+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="b40bffcd-d228-4665-b0ed-2564b93d23ee" classname="selenium-pytest-reverse" kind="teardown" time="0.05" timestamp="2026-12-09T11:35:22.848+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,33 @@
+{
+  "before": 0,
+  "during": 1,
+  "after": 0,
+  "waited_for_start": true,
+  "exit_code": 143,
+  "junit": [
+    [
+      "Test Setup (Place order)",
+      "ERROR"
+    ],
+    [
+      "Place order",
+      "NOT_RUN"
+    ],
+    [
+      "Test Teardown (Place order)",
+      "NOT_RUN"
+    ],
+    [
+      "Test Setup (Broken checkout)",
+      "NOT_RUN"
+    ],
+    [
+      "Broken checkout",
+      "NOT_RUN"
+    ],
+    [
+      "Test Teardown (Broken checkout)",
+      "NOT_RUN"
+    ]
+  ]
+}

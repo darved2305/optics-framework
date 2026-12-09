@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="worker-stop on ChromeA" id="ChromeA" device="ChromeA" tests="6" failures="0" errors="1" skipped="5" time="0.68" timestamp="2026-12-09T11:46:26.981+05:30">
+    <testcase name="Test Setup (Place order)" id="981277d8-337d-4e81-88ce-2ef69d94484f" classname="worker-stop on ChromeA" kind="setup" time="0.68" timestamp="2026-12-09T11:46:26.981+05:30" status="ERROR">
+      <kw name="Open" type="setup" status="NOT_RUN">
+        <kw name="Launch App" status="NOT_RUN" />
+      </kw>
+      <error message="The run ended before this test case reported a result." type="Error" code="E0706">The run ended before this test case reported a result.</error>
+    </testcase>
+    <testcase name="Place order" classname="worker-stop on ChromeA" kind="test" time="0" status="NOT_RUN">
+      <kw name="Healthy" type="setup" status="NOT_RUN">
+        <kw name="Press Element" status="NOT_RUN" />
+        <kw name="Assert Presence" status="NOT_RUN" />
+      </kw>
+      <skipped message="The run ended before this test case started." />
+    </testcase>
+    <testcase name="Test Teardown (Place order)" classname="worker-stop on ChromeA" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="After" type="setup" status="NOT_RUN">
+        <kw name="Assert Presence" status="NOT_RUN" />
+      </kw>
+      <skipped message="The run ended before this test case started." />
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" classname="worker-stop on ChromeA" kind="setup" time="0" status="NOT_RUN">
+      <kw name="Open" type="setup" status="NOT_RUN">
+        <kw name="Launch App" status="NOT_RUN" />
+      </kw>
+      <skipped message="The run ended before this test case started." />
+    </testcase>
+    <testcase name="Broken checkout" classname="worker-stop on ChromeA" kind="test" time="0" status="NOT_RUN">
+      <kw name="Broken" type="setup" status="NOT_RUN">
+        <kw name="Launch App" status="NOT_RUN" />
+        <kw name="Press Element" status="NOT_RUN" />
+        <kw name="Assert Presence" status="NOT_RUN" />
+      </kw>
+      <skipped message="The run ended before this test case started." />
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" classname="worker-stop on ChromeA" kind="teardown" time="0" status="NOT_RUN">
+      <kw name="After" type="setup" status="NOT_RUN">
+        <kw name="Assert Presence" status="NOT_RUN" />
+      </kw>
+      <skipped message="The run ended before this test case started." />
+    </testcase>
+  </testsuite>
+</testsuites>

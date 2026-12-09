@@ -1,0 +1,1722 @@
+[
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 1,
+    "suite_s": 2.1651859579142183,
+    "peak_rss_mib": 973.8125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.19984674989245832
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.24497799994423985
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 1,
+    "suite_s": 2.3668166249990463,
+    "peak_rss_mib": 955.515625,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.5563769589643925
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.2487369580194354
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.05789483292028308
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 2,
+    "suite_s": 1.8328657080419362,
+    "peak_rss_mib": 974.0,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.19057512504514307
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.18414158292580396
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.061580375069752336
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 2,
+    "suite_s": 1.7492473339661956,
+    "peak_rss_mib": 974.609375,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.17236049997154623
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19943654199596494
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 3,
+    "suite_s": 1.7251498330151662,
+    "peak_rss_mib": 970.140625,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.1563495839945972
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.20091070793569088
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 3,
+    "suite_s": 1.8252754589775577,
+    "peak_rss_mib": 971.78125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.1827591669280082
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19514649990014732
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.06336612498853356
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 4,
+    "suite_s": 1.8135997500503436,
+    "peak_rss_mib": 972.109375,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.18998570903204381
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19532924995291978
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.06177516689058393
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 4,
+    "suite_s": 1.7430621250532568,
+    "peak_rss_mib": 971.859375,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.20212933397851884
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.17341187503188848
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 5,
+    "suite_s": 1.7418859159806743,
+    "peak_rss_mib": 972.265625,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.19352416705805808
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.1794908340089023
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 5,
+    "suite_s": 1.8037719159619883,
+    "peak_rss_mib": 973.78125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.17910633306019008
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.18811408302281052
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.07210754102561623
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 6,
+    "suite_s": 2.3414437499595806,
+    "peak_rss_mib": 946.046875,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.2523113751085475
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.5524034999543801
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.056088290992192924
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 6,
+    "suite_s": 1.894363750005141,
+    "peak_rss_mib": 928.046875,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.244144708965905
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.21524870803114027
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 7,
+    "suite_s": 1.7843333749333397,
+    "peak_rss_mib": 965.03125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.20026808301918209
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19820591597817838
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 7,
+    "suite_s": 1.825612249900587,
+    "peak_rss_mib": 972.859375,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.183507916983217
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19482212502043694
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.06746995798312128
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 8,
+    "suite_s": 1.8747576250461861,
+    "peak_rss_mib": 974.8125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.18071416695602238
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.22125941596459597
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.06526825006585568
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 8,
+    "suite_s": 1.7639512909809127,
+    "peak_rss_mib": 973.328125,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.1922927499981597
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.19956683297641575
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 9,
+    "suite_s": 1.7248013339703903,
+    "peak_rss_mib": 973.96875,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.19004708400461823
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.1837257909355685
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 9,
+    "suite_s": 1.8115777500206605,
+    "peak_rss_mib": 972.71875,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.18856604199390858
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.176006417023018
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.06081312499009073
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "after",
+    "sample": 10,
+    "suite_s": 1.8720904999645427,
+    "peak_rss_mib": 974.4375,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.20670175005216151
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.17463583301287144
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.10154312499798834
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "playwright",
+    "mode": "before",
+    "sample": 10,
+    "suite_s": 2.3083361660828814,
+    "peak_rss_mib": 971.015625,
+    "starts": [
+      {
+        "operation": "_launch_browser",
+        "seconds": 0.23425741703249514
+      },
+      {
+        "operation": "_open_new_context",
+        "seconds": 0.6124976250575855
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 1,
+    "suite_s": 1.0525557090295479,
+    "peak_rss_mib": 824.078125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.3085739159723744
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 1,
+    "suite_s": 1.406429833965376,
+    "peak_rss_mib": 794.375,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.3033864999888465
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.3026225420180708
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 2,
+    "suite_s": 1.3471535409335047,
+    "peak_rss_mib": 818.5,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.28465737507212907
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.2989023340633139
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 2,
+    "suite_s": 1.034421458025463,
+    "peak_rss_mib": 838.328125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2841801659669727
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 3,
+    "suite_s": 1.0764037910848856,
+    "peak_rss_mib": 805.625,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.3124384169932455
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 3,
+    "suite_s": 1.8533405419439077,
+    "peak_rss_mib": 795.984375,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.3337442920310423
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.3067083329660818
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 4,
+    "suite_s": 1.6033992089796811,
+    "peak_rss_mib": 831.9375,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2890780000016093
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.3021954169962555
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 4,
+    "suite_s": 0.9863727079937235,
+    "peak_rss_mib": 828.203125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2800938750151545
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 5,
+    "suite_s": 0.9509270420530811,
+    "peak_rss_mib": 830.53125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2908885410288349
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 5,
+    "suite_s": 1.3483537499560043,
+    "peak_rss_mib": 832.09375,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2809049169300124
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.32493575010448694
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 6,
+    "suite_s": 1.4786660419777036,
+    "peak_rss_mib": 851.515625,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.29971812502481043
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.2982327090576291
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 6,
+    "suite_s": 1.594409417011775,
+    "peak_rss_mib": 834.609375,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.6801425839075819
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 7,
+    "suite_s": 1.0302629169309512,
+    "peak_rss_mib": 834.21875,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2955210000509396
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 7,
+    "suite_s": 1.4107898749643937,
+    "peak_rss_mib": 796.703125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.28814279194921255
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.3280503749847412
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 8,
+    "suite_s": 1.4054766669869423,
+    "peak_rss_mib": 827.25,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2824946250766516
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.31481733405962586
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 8,
+    "suite_s": 1.0705771249486133,
+    "peak_rss_mib": 832.953125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.2921869159908965
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 9,
+    "suite_s": 1.0756852920167148,
+    "peak_rss_mib": 834.21875,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.31221808306872845
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 9,
+    "suite_s": 1.4678485000040382,
+    "peak_rss_mib": 781.625,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.31108820892404765
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.30805566592607647
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "after",
+    "sample": 10,
+    "suite_s": 1.4691327499458566,
+    "peak_rss_mib": 791.421875,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.31460225000046194
+      },
+      {
+        "operation": "start_session",
+        "seconds": 0.3151297499425709
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  },
+  {
+    "engine": "selenium",
+    "mode": "before",
+    "sample": 10,
+    "suite_s": 1.0773566659772769,
+    "peak_rss_mib": 787.8125,
+    "starts": [
+      {
+        "operation": "start_session",
+        "seconds": 0.3176337090553716
+      }
+    ],
+    "junit": [
+      [
+        "Test Setup (Place order)",
+        "PASS"
+      ],
+      [
+        "Place order",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Place order)",
+        "PASS"
+      ],
+      [
+        "Test Setup (Broken checkout)",
+        "PASS"
+      ],
+      [
+        "Broken checkout",
+        "PASS"
+      ],
+      [
+        "Test Teardown (Broken checkout)",
+        "PASS"
+      ]
+    ]
+  }
+]

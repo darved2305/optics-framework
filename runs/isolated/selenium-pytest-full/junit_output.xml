@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="selenium-pytest-full" id="1a772b23-1274-46f4-9801-8957b79513f7" tests="6" failures="1" errors="0" skipped="0" time="1.21" timestamp="2026-12-09T11:46:51.194+05:30">
+    <testcase name="Test Setup (Place order)" id="b3053e28-44f9-44d4-afeb-21393ccf9b29" classname="selenium-pytest-full" kind="setup" time="0.38" timestamp="2026-12-09T11:46:51.194+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="645063f9-b607-4870-984f-939ff6881728" classname="selenium-pytest-full" kind="test" time="0.18" timestamp="2026-12-09T11:46:51.577+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.005" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.004" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="afb9bee5-03ce-4ed8-9e9a-62424c58d642" classname="selenium-pytest-full" kind="teardown" time="0.06" timestamp="2026-12-09T11:46:51.754+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.003" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Broken checkout)" id="c508c729-acb2-40ca-82fa-3a67a2e376df" classname="selenium-pytest-full" kind="setup" time="0.45" timestamp="2026-12-09T11:46:51.817+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="33c4a5bd-fe03-4cac-b8ae-7a87d6a51c19" classname="selenium-pytest-full" kind="test" time="0.09" timestamp="2026-12-09T11:46:52.272+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" code="E0201">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.003" />
+        </kw>
+        <kw name="Assert Presence" status="FAIL" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201">
+          <lookup strategy="Text" time="0.004" />
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="015234fb-3569-49f6-b585-78a87723101d" classname="selenium-pytest-full" kind="teardown" time="0.05" timestamp="2026-12-09T11:46:52.415+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

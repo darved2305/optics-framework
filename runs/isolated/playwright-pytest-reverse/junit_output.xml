@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="playwright-pytest-reverse" id="5b1323d5-972e-4dad-ac09-93ab6ac134bd" tests="6" failures="1" errors="0" skipped="0" time="1.04" timestamp="2026-12-09T11:46:43.372+05:30">
+    <testcase name="Test Setup (Broken checkout)" id="fdc9d14c-393a-47bf-afb1-53622c32c183" classname="playwright-pytest-reverse" kind="setup" time="0.57" timestamp="2026-12-09T11:46:43.372+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Broken checkout" id="19d5fa57-2818-4750-b5ac-41be24ced305" classname="playwright-pytest-reverse" kind="test" time="0.15" timestamp="2026-12-09T11:46:43.947+05:30" status="FAIL">
+      <kw name="Broken" type="setup" status="FAIL" code="E0201">
+        <kw name="Launch App" status="PASS" />
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.009" />
+        </kw>
+        <kw name="Assert Presence" status="FAIL" message="'css=#receipt:not([hidden])' is not on the screen." code="E0201">
+          <lookup strategy="Text" time="0.002" />
+        </kw>
+      </kw>
+      <failure message="'css=#receipt:not([hidden])' is not on the screen." type="Failure" code="E0201">'css=#receipt:not([hidden])' is not on the screen.
+Make sure that the screen shows the element when this step starts, or correct its locator.</failure>
+    </testcase>
+    <testcase name="Test Teardown (Broken checkout)" id="8e44493e-56a0-414a-af11-7fd370e04a02" classname="playwright-pytest-reverse" kind="teardown" time="0.03" timestamp="2026-12-09T11:46:44.658+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Setup (Place order)" id="e3e61866-c143-40f6-a284-58e25d915527" classname="playwright-pytest-reverse" kind="setup" time="0.08" timestamp="2026-12-09T11:46:44.687+05:30" status="PASS">
+      <kw name="Open" type="setup" status="PASS">
+        <kw name="Launch App" status="PASS" />
+      </kw>
+    </testcase>
+    <testcase name="Place order" id="cdfb5c70-7db8-4522-997f-cddc5f317364" classname="playwright-pytest-reverse" kind="test" time="0.18" timestamp="2026-12-09T11:46:44.767+05:30" status="PASS">
+      <kw name="Healthy" type="setup" status="PASS">
+        <kw name="Press Element" status="PASS">
+          <lookup strategy="Text" time="0.007" />
+        </kw>
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+    <testcase name="Test Teardown (Place order)" id="0943b004-f9a2-475c-89cb-8cf0aa419937" classname="playwright-pytest-reverse" kind="teardown" time="0.03" timestamp="2026-12-09T11:46:44.943+05:30" status="PASS">
+      <kw name="After" type="setup" status="PASS">
+        <kw name="Assert Presence" status="PASS">
+          <lookup strategy="Text" time="0.001" />
+        </kw>
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>
