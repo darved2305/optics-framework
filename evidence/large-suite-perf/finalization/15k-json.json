@@ -1,0 +1,146 @@
+[
+  {
+    "label": "published",
+    "wall": 6.791600833996199,
+    "execution": 4.262654124991968,
+    "startup": 0.5258145839907229,
+    "planning": 0.38000091700814664,
+    "junit_json": 1.520291666034609,
+    "launcher_elapsed": 6.688761292025447,
+    "process_peak_rss_bytes": 726466560,
+    "sampled_tree_rss_bytes": 717275136,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43241693,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 1
+  },
+  {
+    "label": "candidate",
+    "wall": 5.882741165929474,
+    "execution": 4.168338915915228,
+    "startup": 0.4312668329803273,
+    "planning": 0.3004270000383258,
+    "junit_json": 0.8604501670924947,
+    "launcher_elapsed": 5.760482916026376,
+    "process_peak_rss_bytes": 390807552,
+    "sampled_tree_rss_bytes": 390807552,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43241290,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 1
+  },
+  {
+    "label": "candidate",
+    "wall": 5.855710707954131,
+    "execution": 4.217643458861858,
+    "startup": 0.4056569159729406,
+    "planning": 0.3074277911800891,
+    "junit_json": 0.840950999991037,
+    "launcher_elapsed": 5.771679166005924,
+    "process_peak_rss_bytes": 390660096,
+    "sampled_tree_rss_bytes": 390660096,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43242025,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 2
+  },
+  {
+    "label": "published",
+    "wall": 6.618942208006047,
+    "execution": 4.211015458917245,
+    "startup": 0.410136750084348,
+    "planning": 0.3071629989426583,
+    "junit_json": 1.5388114580418915,
+    "launcher_elapsed": 6.467126665986143,
+    "process_peak_rss_bytes": 743227392,
+    "sampled_tree_rss_bytes": 743227392,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43242195,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 2
+  },
+  {
+    "label": "published",
+    "wall": 6.613637707894668,
+    "execution": 4.276595958974212,
+    "startup": 0.41448887495789677,
+    "planning": 0.3207963750464842,
+    "junit_json": 1.488838666002266,
+    "launcher_elapsed": 6.5007198749808595,
+    "process_peak_rss_bytes": 743292928,
+    "sampled_tree_rss_bytes": 733069312,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43241527,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 3
+  },
+  {
+    "label": "candidate",
+    "wall": 6.1545974999899045,
+    "execution": 4.473087458056398,
+    "startup": 0.4213711250340566,
+    "planning": 0.31323508301284164,
+    "junit_json": 0.828400541911833,
+    "launcher_elapsed": 6.036094208015129,
+    "process_peak_rss_bytes": 390660096,
+    "sampled_tree_rss_bytes": 390660096,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 43240897,
+      "report": 0,
+      "jpg": 0
+    },
+    "trial": 3
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "label": "published",
+    "wall": 6.6992431669496,
+    "execution": 5.82987483299803,
+    "startup": 0.7502501660492271,
+    "planning": 0.0019460839685052633,
+    "junit_json": 0.002403042046353221,
+    "html": 0.003763040993362665,
+    "launcher_elapsed": 6.588237166055478,
+    "process_peak_rss_bytes": 149913600,
+    "sampled_tree_rss_bytes": 2035286016,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67195,
+      "json": 154983,
+      "report": 496361,
+      "jpg": 1015060
+    },
+    "trial": 1
+  },
+  {
+    "label": "candidate",
+    "wall": 6.5163120839279145,
+    "execution": 5.661696083145216,
+    "startup": 0.6906107919057831,
+    "planning": 0.0038420410128310323,
+    "junit_json": 0.0023752920096740127,
+    "html": 0.002833791892044246,
+    "launcher_elapsed": 6.3613579999655485,
+    "process_peak_rss_bytes": 150503424,
+    "sampled_tree_rss_bytes": 2256584704,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67189,
+      "json": 154958,
+      "report": 496361,
+      "jpg": 1015060
+    },
+    "trial": 1
+  }
+]
