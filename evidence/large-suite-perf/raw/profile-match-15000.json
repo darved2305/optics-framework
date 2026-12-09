@@ -1,0 +1,50 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/profile-branch-15000/01-main",
+    "wall": 17.011626999941655,
+    "execution": 14.356279999949038,
+    "startup": 0.42644029203802347,
+    "planning": 0.5696408750955015,
+    "junit_json": 1.523316957987845,
+    "launcher_elapsed": 16.875678125070408,
+    "process_peak_rss_bytes": 393936896,
+    "sampled_tree_rss_bytes": 392724480,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/profile-branch-15000/01-branch",
+    "wall": 14.905926792067476,
+    "execution": 11.417818085174076,
+    "startup": 0.590879166033119,
+    "planning": 0.7478660409105942,
+    "junit_json": 1.9443807079223916,
+    "launcher_elapsed": 14.700944000040181,
+    "process_peak_rss_bytes": 298369024,
+    "sampled_tree_rss_bytes": 298139648,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  }
+]

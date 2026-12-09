@@ -1,0 +1,26 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-profile-light/01-main",
+    "wall": 14.925022834097035,
+    "execution": 12.466861041961238,
+    "startup": 0.4064465829869732,
+    "planning": 0.5346081260358915,
+    "junit_json": 1.4286491660168394,
+    "launcher_elapsed": 14.836564917000942,
+    "process_peak_rss_bytes": 397557760,
+    "sampled_tree_rss_bytes": 395952128,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  }
+]

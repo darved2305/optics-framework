@@ -1,0 +1,50 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/repeat-20/01-main",
+    "wall": 0.591075916076079,
+    "execution": 0.031986332847736776,
+    "startup": 0.43000904202926904,
+    "planning": 0.0022940001217648387,
+    "junit_json": 0.002754707937128842,
+    "launcher_elapsed": 0.4670440829358995,
+    "process_peak_rss_bytes": 151093248,
+    "sampled_tree_rss_bytes": 151158784,
+    "verdicts": {
+      "PASS": 60,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 30912,
+      "json": 0,
+      "report": 16589,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/repeat-20/01-branch",
+    "wall": 0.5425945409806445,
+    "execution": 0.028138667927123606,
+    "startup": 0.42743516608607024,
+    "planning": 0.00334995798766613,
+    "junit_json": 0.0030386660946533084,
+    "launcher_elapsed": 0.4619624580955133,
+    "process_peak_rss_bytes": 150798336,
+    "sampled_tree_rss_bytes": 150798336,
+    "verdicts": {
+      "PASS": 60,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 30912,
+      "json": 0,
+      "report": 16588,
+      "jpg": 0
+    }
+  }
+]

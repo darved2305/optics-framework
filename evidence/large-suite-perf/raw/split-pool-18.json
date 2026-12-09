@@ -1,0 +1,52 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/split-pool-18/01-main",
+    "wall": 7.274749042000622,
+    "execution": 6.583641040837392,
+    "startup": 0.569350125035271,
+    "planning": 0.0023000420769676566,
+    "junit_json": 0.0036990420194342732,
+    "html": 0.003931500017642975,
+    "launcher_elapsed": 7.162921749986708,
+    "process_peak_rss_bytes": 150487040,
+    "sampled_tree_rss_bytes": 2288992256,
+    "verdicts": {
+      "PASS": 46,
+      "FAIL": 12,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 96745,
+      "json": 0,
+      "report": 744347,
+      "jpg": 1477484
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/split-pool-18/01-branch",
+    "wall": 8.481859041959979,
+    "execution": 7.794239751179703,
+    "startup": 0.5565091660246253,
+    "planning": 0.0023845419054850936,
+    "junit_json": 0.002659040968865156,
+    "html": 0.003405457944609225,
+    "launcher_elapsed": 8.359197958023287,
+    "process_peak_rss_bytes": 150028288,
+    "sampled_tree_rss_bytes": 1995128832,
+    "verdicts": {
+      "PASS": 46,
+      "FAIL": 12,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 96751,
+      "json": 0,
+      "report": 744335,
+      "jpg": 1477484
+    }
+  }
+]

@@ -1,0 +1,41 @@
+diff --git a/optics_framework/common/Junit_eventhandler.py b/optics_framework/common/Junit_eventhandler.py
+index 0d6100fa..2a984179 100644
+--- a/optics_framework/common/Junit_eventhandler.py
++++ b/optics_framework/common/Junit_eventhandler.py
+@@ -155,0 +156,5 @@ class PlannedCase(NamedTuple):
++class _RunPlan(NamedTuple):
++    cases: list[PlannedCase]
++    by_name: dict[str, PlannedCase]
++
++
+@@ -235 +240 @@ class JUnitEventHandler(EventSubscriber):
+-        self.run_plans: Dict[str, List[PlannedCase]] = {}
++        self.run_plans: Dict[str, _RunPlan] = {}
+@@ -248 +253,4 @@ class JUnitEventHandler(EventSubscriber):
+-        self.run_plans[session_id] = list(plan)
++        by_name: dict[str, PlannedCase] = {}
++        for case in plan:
++            by_name.setdefault(case.name, case)
++        self.run_plans[session_id] = _RunPlan(list(plan), by_name)
+@@ -476 +484 @@ class JUnitEventHandler(EventSubscriber):
+-            self._add_never_started(session_id, plan)
++            self._add_never_started(session_id, plan.cases)
+@@ -500 +508,3 @@ class JUnitEventHandler(EventSubscriber):
+-        return next((case for case in self.run_plans.get(session_id, []) if case.name == name), PlannedCase(name, "", []))
++        plan = self.run_plans.get(session_id)
++        case = plan.by_name.get(name) if plan is not None else None
++        return case if case is not None else PlannedCase(name, "", [])
+diff --git a/optics_framework/common/runner/test_runnner.py b/optics_framework/common/runner/test_runnner.py
+index e09beaec..e74957d9 100644
+--- a/optics_framework/common/runner/test_runnner.py
++++ b/optics_framework/common/runner/test_runnner.py
+@@ -371,0 +372 @@ class TestRunner(Runner):
++        self._cases_by_name: dict[str, TestCaseNode] = {}
+@@ -438,0 +440,2 @@ class TestRunner(Runner):
++            # Named execution has always resolved the first matching node.
++            self._cases_by_name.setdefault(current_test.name, current_test)
+@@ -979,3 +982 @@ class TestRunner(Runner):
+-        current = self.test_cases
+-        while current and current.name != test_case:
+-            current = current.next
++        current = self._cases_by_name.get(test_case)

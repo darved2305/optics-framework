@@ -1,0 +1,15 @@
+diff --git a/optics_framework/common/Junit_eventhandler.py b/optics_framework/common/Junit_eventhandler.py
+index 0d6100fa..f7bd8528 100644
+--- a/optics_framework/common/Junit_eventhandler.py
++++ b/optics_framework/common/Junit_eventhandler.py
+@@ -255,3 +255,7 @@ class JUnitEventHandler(EventSubscriber):
+-        internal_logger.debug(
+-            f"JUnitEventHandler received event: {event.model_dump()}")
+-        self.json_events.append(event.model_dump())
++        debug = internal_logger.isEnabledFor(logging.DEBUG)
++        if self.json_output_path is not None or debug:
++            data = event.model_dump()
++            if debug:
++                internal_logger.debug("JUnitEventHandler received event: %s", data)
++            if self.json_output_path is not None:
++                self.json_events.append(data)

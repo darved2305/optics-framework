@@ -1,0 +1,50 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-unprofiled-main/01-main",
+    "wall": 9.461436084005982,
+    "execution": 7.684059289982542,
+    "startup": 0.7389994589611888,
+    "planning": 0.36041983391623944,
+    "junit_json": 0.5516850841231644,
+    "launcher_elapsed": 9.335163666983135,
+    "process_peak_rss_bytes": 397000704,
+    "sampled_tree_rss_bytes": 396673024,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-unprofiled-main/02-main",
+    "wall": 10.068067584070377,
+    "execution": 8.330929792136885,
+    "startup": 0.505449999938719,
+    "planning": 0.4206072499509901,
+    "junit_json": 0.6480117079336196,
+    "launcher_elapsed": 9.904998749960214,
+    "process_peak_rss_bytes": 383647744,
+    "sampled_tree_rss_bytes": 377683968,
+    "verdicts": {
+      "PASS": 15000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 6900255,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/stop-pool/01-main",
+    "wall": 2.2638679170049727,
+    "execution": 1.7257726249517873,
+    "startup": 0.4444552920758724,
+    "planning": 0.0022832079557701945,
+    "junit_json": 0.002131959074176848,
+    "html": 0.0008336249738931656,
+    "launcher_elapsed": 2.1754767090315,
+    "process_peak_rss_bytes": 149946368,
+    "sampled_tree_rss_bytes": 1829388288,
+    "verdicts": {
+      "PASS": 4,
+      "FAIL": 0,
+      "ERROR": 2,
+      "NOT_RUN": 58
+    },
+    "bytes": {
+      "xml": 29387,
+      "json": 0,
+      "report": 24286,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/stop-pool/01-branch",
+    "wall": 1.8708526249974966,
+    "execution": 1.362324042012915,
+    "startup": 0.4143583750119433,
+    "planning": 0.002000999986194074,
+    "junit_json": 0.001960832974873483,
+    "html": 0.0006097080186009407,
+    "launcher_elapsed": 1.7812539580045268,
+    "process_peak_rss_bytes": 150323200,
+    "sampled_tree_rss_bytes": 2184151040,
+    "verdicts": {
+      "PASS": 4,
+      "FAIL": 0,
+      "ERROR": 2,
+      "NOT_RUN": 58
+    },
+    "bytes": {
+      "xml": 29387,
+      "json": 0,
+      "report": 24287,
+      "jpg": 0
+    }
+  }
+]

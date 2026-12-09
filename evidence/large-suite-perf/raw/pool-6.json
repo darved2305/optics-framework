@@ -1,0 +1,152 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/01-main",
+    "wall": 4.921431250055321,
+    "execution": 4.368804377038032,
+    "startup": 0.44383900007233024,
+    "planning": 0.002593790995888412,
+    "junit_json": 0.00235533295199275,
+    "html": 0.002822207985445857,
+    "launcher_elapsed": 4.820414709043689,
+    "process_peak_rss_bytes": 150175744,
+    "sampled_tree_rss_bytes": 2253176832,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67191,
+      "json": 154989,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/01-branch",
+    "wall": 6.402466582949273,
+    "execution": 5.798774208989926,
+    "startup": 0.5013126659905538,
+    "planning": 0.001963124959729612,
+    "junit_json": 0.0021421670680865645,
+    "html": 0.0022664580028504133,
+    "launcher_elapsed": 6.306458625011146,
+    "process_peak_rss_bytes": 149995520,
+    "sampled_tree_rss_bytes": 2258092032,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67195,
+      "json": 155018,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/02-branch",
+    "wall": 6.713079874985851,
+    "execution": 6.165659540100023,
+    "startup": 0.4384250419680029,
+    "planning": 0.0028148340061306953,
+    "junit_json": 0.002303791930899024,
+    "html": 0.0025451669935137033,
+    "launcher_elapsed": 6.6117483749985695,
+    "process_peak_rss_bytes": 149979136,
+    "sampled_tree_rss_bytes": 2151759872,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67195,
+      "json": 154959,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/02-main",
+    "wall": 6.015042416052893,
+    "execution": 5.44416720897425,
+    "startup": 0.46771950006950647,
+    "planning": 0.003192082978785038,
+    "junit_json": 0.0025792079977691174,
+    "html": 0.0023753750137984753,
+    "launcher_elapsed": 5.920033375034109,
+    "process_peak_rss_bytes": 150126592,
+    "sampled_tree_rss_bytes": 2249211904,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67197,
+      "json": 154974,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/03-main",
+    "wall": 6.4641142500331625,
+    "execution": 5.923268542042933,
+    "startup": 0.4183474170276895,
+    "planning": 0.0018277079798281193,
+    "junit_json": 0.0021274590399116278,
+    "html": 0.002833415986970067,
+    "launcher_elapsed": 6.348404542077333,
+    "process_peak_rss_bytes": 149995520,
+    "sampled_tree_rss_bytes": 2263220224,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67191,
+      "json": 154958,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-6/03-branch",
+    "wall": 5.91994762502145,
+    "execution": 5.370098915300332,
+    "startup": 0.41902404197026044,
+    "planning": 0.0018239169148728251,
+    "junit_json": 0.0021179589675739408,
+    "html": 0.0026659169234335423,
+    "launcher_elapsed": 5.795730750076473,
+    "process_peak_rss_bytes": 151633920,
+    "sampled_tree_rss_bytes": 2281226240,
+    "verdicts": {
+      "PASS": 32,
+      "FAIL": 8,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 67193,
+      "json": 154961,
+      "report": 496361,
+      "jpg": 1015060
+    }
+  }
+]

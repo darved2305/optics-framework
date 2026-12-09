@@ -1,0 +1,29 @@
+=== main ===
+Wed Dec  9 11:47:46 2026    /tmp/optics-scale-matched/profile-branch-15000/01-main/phases.prof
+
+         41735971 function calls (41450805 primitive calls) in 16.426 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1206 to 4 due to restriction <'(test_runnner.py.*_process_test_case|Junit_eventhandler.py.*(_planned|on_event)|model_dump)'>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   105000    2.890    0.000    8.783    0.000 /optics_framework/common/runner/test_runnner.py:970(_process_test_case)
+    90002    0.280    0.000    2.786    0.000 /optics_framework/common/Junit_eventhandler.py:254(on_event)
+    15000    0.021    0.000    1.487    0.000 /optics_framework/common/Junit_eventhandler.py:499(_planned)
+   450008    0.079    0.000    0.516    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/pydantic/main.py:472(model_dump)
+
+
+
+=== branch ===
+Wed Dec  9 11:48:01 2026    /tmp/optics-scale-matched/profile-branch-15000/01-branch/phases.prof
+
+         41105958 function calls (40820792 primitive calls) in 14.085 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1205 to 4 due to restriction <'(test_runnner.py.*_process_test_case|Junit_eventhandler.py.*(_planned|on_event)|model_dump)'>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   105000    0.120    0.000    6.884    0.000 /optics_framework/common/runner/test_runnner.py:973(_process_test_case)
+    90002    0.081    0.000    1.025    0.000 /optics_framework/common/Junit_eventhandler.py:262(on_event)
+   270004    0.065    0.000    0.411    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/pydantic/main.py:472(model_dump)
+    15000    0.006    0.000    0.012    0.000 /optics_framework/common/Junit_eventhandler.py:511(_planned)

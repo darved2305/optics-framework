@@ -1,0 +1,61 @@
+{"startup": 0.4377940419362858, "planning": 0.04657816595863551, "junit_json": 0.018830791930668056, "worker_elapsed": 15.382047959021293, "process_peak_rss_bytes": 162168832}
+Wed Dec  9 11:49:48 2026    /tmp/optics-scale-matched/profile-worker-pool/01-main/phases.worker-10959.prof
+
+         1105539 function calls (1072530 primitive calls) in 15.374 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2560 to 20 due to restriction <'(run_all|_capture_failure_artifacts|_save_failure_elements|_save_end_of_run|_execute_keyword|_compute_expression|_playwright|_assert_elements|poll|waiter|_planned|on_event)'>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      566    0.000    0.000   14.469    0.026 /optics_framework/common/runner/test_runnner.py:1182(run_all)
+      294    0.001    0.000    9.193    0.031 /optics_framework/common/runner/test_runnner.py:613(_execute_keyword)
+       16    0.000    0.000    8.246    0.515 /optics_framework/common/runner/test_runnner.py:792(_save_failure_elements)
+       16    0.000    0.000    5.214    0.326 /optics_framework/common/runner/test_runnner.py:182(_capture_failure_artifacts)
+        1    0.000    0.000    0.033    0.033 /optics_framework/common/runner/test_runnner.py:832(_save_end_of_run)
+      542    0.003    0.000    0.013    0.000 /optics_framework/common/Junit_eventhandler.py:254(on_event)
+      542    0.001    0.000    0.012    0.000 /optics_framework/helper/pool_worker.py:168(on_event)
+      144    0.000    0.000    0.009    0.000 /optics_framework/common/strategies.py:1254(_can_strategy_assert_elements)
+       72    0.000    0.000    0.004    0.000 /optics_framework/api/flow_control.py:1041(_compute_expression)
+      354    0.000    0.000    0.001    0.000 /lib/python3.12/asyncio/streams.py:474(_wakeup_waiter)
+       74    0.000    0.000    0.000    0.000 /optics_framework/common/Junit_eventhandler.py:499(_planned)
+       48    0.000    0.000    0.000    0.000 /optics_framework/common/poll_wait.py:27(checking_rounds)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_waiter.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_waiter.py:28(Waiter)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:31(__init__)
+        1    0.000    0.000    0.000    0.000 /optics_framework/common/execution.py:287(_execution_event)
+       48    0.000    0.000    0.000    0.000 /optics_framework/common/poll_wait.py:61(__init__)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/async_api/__init__.py:96(async_playwright)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:23(Playwright)
+
+
+
+{"startup": 0.4384552499977872, "planning": 0.04726824909448624, "junit_json": 0.01484620792325586, "worker_elapsed": 15.540266667027026, "process_peak_rss_bytes": 162119680}
+Wed Dec  9 11:49:48 2026    /tmp/optics-scale-matched/profile-worker-pool/01-main/phases.worker-10960.prof
+
+         1106207 function calls (1073170 primitive calls) in 15.535 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2560 to 20 due to restriction <'(run_all|_capture_failure_artifacts|_save_failure_elements|_save_end_of_run|_execute_keyword|_compute_expression|_playwright|_assert_elements|poll|waiter|_planned|on_event)'>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      566    0.000    0.000   14.625    0.026 /optics_framework/common/runner/test_runnner.py:1182(run_all)
+      294    0.001    0.000    9.497    0.032 /optics_framework/common/runner/test_runnner.py:613(_execute_keyword)
+       16    0.000    0.000    8.470    0.529 /optics_framework/common/runner/test_runnner.py:792(_save_failure_elements)
+       16    0.000    0.000    4.550    0.284 /optics_framework/common/runner/test_runnner.py:182(_capture_failure_artifacts)
+        1    0.000    0.000    0.548    0.548 /optics_framework/common/runner/test_runnner.py:832(_save_end_of_run)
+      542    0.003    0.000    0.014    0.000 /optics_framework/common/Junit_eventhandler.py:254(on_event)
+      542    0.001    0.000    0.013    0.000 /optics_framework/helper/pool_worker.py:168(on_event)
+      144    0.000    0.000    0.009    0.000 /optics_framework/common/strategies.py:1254(_can_strategy_assert_elements)
+       72    0.000    0.000    0.005    0.000 /optics_framework/api/flow_control.py:1041(_compute_expression)
+      358    0.000    0.000    0.001    0.000 /lib/python3.12/asyncio/streams.py:474(_wakeup_waiter)
+       74    0.000    0.000    0.000    0.000 /optics_framework/common/Junit_eventhandler.py:499(_planned)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:1(<module>)
+       48    0.000    0.000    0.000    0.000 /optics_framework/common/poll_wait.py:27(checking_rounds)
+        1    0.000    0.000    0.000    0.000 /optics_framework/common/execution.py:287(_execution_event)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_waiter.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_waiter.py:28(Waiter)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:31(__init__)
+       48    0.000    0.000    0.000    0.000 /optics_framework/common/poll_wait.py:61(__init__)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/async_api/__init__.py:96(async_playwright)
+        1    0.000    0.000    0.000    0.000 /tmp/optics-handoff-py312.OwiEfz/lib/python3.12/site-packages/playwright/_impl/_playwright.py:23(Playwright)

@@ -1,0 +1,38 @@
+light-15000
+01-main: normalized JUnit, JSON and HTML parity passed
+02-indexes: normalized JUnit, JSON and HTML parity passed
+03-retention: normalized JUnit, JSON and HTML parity passed
+04-branch: normalized JUnit, JSON and HTML parity passed
+light-2000
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+light-json-5000
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+repeat-20
+01-main: normalized JUnit, JSON and HTML parity passed
+stop-pool
+01-main: normalized JUnit, JSON and HTML parity passed
+browser-9
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+pool-6
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+pool-24
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+pool-light-8000
+01-main: normalized JUnit, JSON and HTML parity passed
+02-branch: normalized JUnit, JSON and HTML parity passed
+03-main: normalized JUnit, JSON and HTML parity passed
+individual-indexes
+01-main: normalized JUnit, JSON and HTML parity passed
+02-runner: normalized JUnit, JSON and HTML parity passed
+03-junit: normalized JUnit, JSON and HTML parity passed
+Split parity passed for 18 cases, preserving per-device ordering and attachment ownership

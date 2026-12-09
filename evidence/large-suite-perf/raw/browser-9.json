@@ -1,0 +1,146 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/01-main",
+    "wall": 6.617822917061858,
+    "execution": 6.067596374894492,
+    "startup": 0.4120823750272393,
+    "planning": 0.01641570799984038,
+    "junit_json": 0.0029106250731274486,
+    "launcher_elapsed": 6.4990050829946995,
+    "process_peak_rss_bytes": 172064768,
+    "sampled_tree_rss_bytes": 1066401792,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23286,
+      "json": 0,
+      "report": 0,
+      "jpg": 742540
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/01-branch",
+    "wall": 7.078067333088256,
+    "execution": 6.283434709068388,
+    "startup": 0.6288660420104861,
+    "planning": 0.02660337497945875,
+    "junit_json": 0.0034931659465655684,
+    "launcher_elapsed": 6.942397292004898,
+    "process_peak_rss_bytes": 170835968,
+    "sampled_tree_rss_bytes": 1047592960,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23287,
+      "json": 0,
+      "report": 0,
+      "jpg": 738742
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/02-branch",
+    "wall": 9.44061495794449,
+    "execution": 8.28494170808699,
+    "startup": 0.9546452909708023,
+    "planning": 0.03830491693224758,
+    "junit_json": 0.0031034169951453805,
+    "launcher_elapsed": 9.280995332985185,
+    "process_peak_rss_bytes": 160677888,
+    "sampled_tree_rss_bytes": 1016627200,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23286,
+      "json": 0,
+      "report": 0,
+      "jpg": 741598
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/02-main",
+    "wall": 7.76167074998375,
+    "execution": 7.070361001067795,
+    "startup": 0.5398692499147728,
+    "planning": 0.020848999032750726,
+    "junit_json": 0.0025824999902397394,
+    "launcher_elapsed": 7.633661750005558,
+    "process_peak_rss_bytes": 172212224,
+    "sampled_tree_rss_bytes": 1069875200,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23286,
+      "json": 0,
+      "report": 0,
+      "jpg": 741368
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/03-main",
+    "wall": 7.7299291249364614,
+    "execution": 6.999728209222667,
+    "startup": 0.5305726669030264,
+    "planning": 0.04257541580591351,
+    "junit_json": 0.0025914580328390002,
+    "launcher_elapsed": 7.575467749964446,
+    "process_peak_rss_bytes": 172507136,
+    "sampled_tree_rss_bytes": 1063616512,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23285,
+      "json": 0,
+      "report": 0,
+      "jpg": 738742
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/browser-9/03-branch",
+    "wall": 7.7275530830956995,
+    "execution": 6.94340604392346,
+    "startup": 0.6259884580504149,
+    "planning": 0.025264333002269268,
+    "junit_json": 0.0026340821059420705,
+    "launcher_elapsed": 7.597292917082086,
+    "process_peak_rss_bytes": 172195840,
+    "sampled_tree_rss_bytes": 1066041344,
+    "verdicts": {
+      "PASS": 23,
+      "FAIL": 6,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 23286,
+      "json": 0,
+      "report": 0,
+      "jpg": 738742
+    }
+  }
+]

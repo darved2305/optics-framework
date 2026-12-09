@@ -1,0 +1,146 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/01-main",
+    "wall": 1.560164999915287,
+    "execution": 0.7100372907007113,
+    "startup": 0.6405810830183327,
+    "planning": 0.032841292093507946,
+    "junit_json": 0.07206712616607547,
+    "launcher_elapsed": 1.4555267919786274,
+    "process_peak_rss_bytes": 180748288,
+    "sampled_tree_rss_bytes": 180748288,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/01-branch",
+    "wall": 1.1491404579719529,
+    "execution": 0.5401721650268883,
+    "startup": 0.4241318329004571,
+    "planning": 0.03313087613787502,
+    "junit_json": 0.06982970889657736,
+    "launcher_elapsed": 1.0672645829617977,
+    "process_peak_rss_bytes": 171868160,
+    "sampled_tree_rss_bytes": 171606016,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/02-branch",
+    "wall": 1.1630054170964286,
+    "execution": 0.5406085001304746,
+    "startup": 0.41372641595080495,
+    "planning": 0.032364499871619046,
+    "junit_json": 0.07248887501191348,
+    "launcher_elapsed": 1.059188290964812,
+    "process_peak_rss_bytes": 171868160,
+    "sampled_tree_rss_bytes": 171868160,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/02-main",
+    "wall": 1.2570476250257343,
+    "execution": 0.6406853750813752,
+    "startup": 0.42335325002204627,
+    "planning": 0.03133383404929191,
+    "junit_json": 0.06910745787899941,
+    "launcher_elapsed": 1.1644799170317128,
+    "process_peak_rss_bytes": 180666368,
+    "sampled_tree_rss_bytes": 180305920,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/03-main",
+    "wall": 1.200462416978553,
+    "execution": 0.6360689591383561,
+    "startup": 0.3972555829677731,
+    "planning": 0.0311820408096537,
+    "junit_json": 0.07216104201506823,
+    "launcher_elapsed": 1.1366676249308512,
+    "process_peak_rss_bytes": 180748288,
+    "sampled_tree_rss_bytes": 180355072,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/light-2000/03-branch",
+    "wall": 1.1527512919856235,
+    "execution": 0.5640462490264326,
+    "startup": 0.41478966595605016,
+    "planning": 0.03151679190341383,
+    "junit_json": 0.07217358401976526,
+    "launcher_elapsed": 1.0825262909056619,
+    "process_peak_rss_bytes": 172408832,
+    "sampled_tree_rss_bytes": 172408832,
+    "verdicts": {
+      "PASS": 2000,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 920254,
+      "json": 0,
+      "report": 0,
+      "jpg": 0
+    }
+  }
+]

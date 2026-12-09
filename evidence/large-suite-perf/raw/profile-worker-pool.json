@@ -1,0 +1,27 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/profile-worker-pool/01-main",
+    "wall": 16.684295124956407,
+    "execution": 16.089096084004268,
+    "startup": 0.425429290975444,
+    "planning": 0.006195374997332692,
+    "junit_json": 0.01582495798356831,
+    "html": 0.017187749966979027,
+    "launcher_elapsed": 16.553733457927592,
+    "process_peak_rss_bytes": 150208512,
+    "sampled_tree_rss_bytes": 2083323904,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253299,
+      "json": 0,
+      "report": 1972709,
+      "jpg": 3792460
+    }
+  }
+]

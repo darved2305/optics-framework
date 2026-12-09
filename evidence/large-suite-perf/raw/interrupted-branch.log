@@ -1,0 +1,34 @@
+11:42:31 RUNNING  test case "Suite Setup" on ChromeA
+11:42:31 RUNNING    module "Open Fixture" on ChromeA
+11:42:32 RUNNING      keyword "Launch App" on ChromeA
+11:42:32 PASS         keyword "Launch App" on ChromeA (0.0s)
+11:42:32 PASS       module "Open Fixture" on ChromeA (0.0s)
+11:42:32 PASS     test case "Suite Setup" on ChromeA (0.0s)
+11:42:32 RUNNING  test case "Setup (Hold)" on ChromeA
+11:42:32 RUNNING    module "Pass" on ChromeA
+11:42:32 RUNNING      keyword "Evaluate" on ChromeA
+11:42:32 PASS         keyword "Evaluate" on ChromeA (0.0s)
+11:42:32 PASS       module "Pass" on ChromeA (0.0s)
+11:42:32 PASS     test case "Setup (Hold)" on ChromeA (0.0s)
+11:42:32 RUNNING  test case "Hold" on ChromeA
+11:42:32 RUNNING    module "Hold" on ChromeA
+11:42:32 RUNNING      keyword "Sleep" on ChromeA
+11:42:32 RUNNING  test case "Suite Setup" on ChromeB
+11:42:32 RUNNING    module "Open Fixture" on ChromeB
+11:42:32 RUNNING      keyword "Launch App" on ChromeB
+11:42:32 PASS         keyword "Launch App" on ChromeB (0.1s)
+11:42:32 PASS       module "Open Fixture" on ChromeB (0.1s)
+11:42:32 PASS     test case "Suite Setup" on ChromeB (0.1s)
+11:42:32 RUNNING  test case "Setup (Hold)" on ChromeB
+11:42:32 RUNNING    module "Pass" on ChromeB
+11:42:32 RUNNING      keyword "Evaluate" on ChromeB
+11:42:32 PASS         keyword "Evaluate" on ChromeB (0.0s)
+11:42:32 PASS       module "Pass" on ChromeB (0.0s)
+11:42:32 PASS     test case "Setup (Hold)" on ChromeB (0.0s)
+11:42:32 RUNNING  test case "Hold" on ChromeB
+11:42:32 RUNNING    module "Hold" on ChromeB
+11:42:32 RUNNING      keyword "Sleep" on ChromeB
+0 test case runs on 2 devices in 1.4s
+
+Report: <PROJECT>/execution_output/report.html
+Operation cancelled by user.

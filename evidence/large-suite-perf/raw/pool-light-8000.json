@@ -1,0 +1,152 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/01-main",
+    "wall": 16.10385704098735,
+    "execution": 14.799575290991925,
+    "startup": 0.6765322920400649,
+    "planning": 0.11858633311931044,
+    "junit_json": 0.3954887919826433,
+    "html": 0.03888149990234524,
+    "launcher_elapsed": 16.02906420803629,
+    "process_peak_rss_bytes": 386203648,
+    "sampled_tree_rss_bytes": 2413363200,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991537,
+      "json": 0,
+      "report": 2579892,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/01-branch",
+    "wall": 11.535190041991882,
+    "execution": 10.407426708028652,
+    "startup": 0.5398114160634577,
+    "planning": 0.08787254197522998,
+    "junit_json": 0.3297697500092909,
+    "html": 0.06719974998850375,
+    "launcher_elapsed": 11.432080166065134,
+    "process_peak_rss_bytes": 293158912,
+    "sampled_tree_rss_bytes": 2447605760,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991537,
+      "json": 0,
+      "report": 2580017,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/02-branch",
+    "wall": 13.4286200000206,
+    "execution": 12.334359417087398,
+    "startup": 0.4248842910164967,
+    "planning": 0.08652762498240918,
+    "junit_json": 0.36850595800206065,
+    "html": 0.09800262493081391,
+    "launcher_elapsed": 13.312279916019179,
+    "process_peak_rss_bytes": 272465920,
+    "sampled_tree_rss_bytes": 2347368448,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991537,
+      "json": 0,
+      "report": 2580079,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/02-main",
+    "wall": 17.32272416597698,
+    "execution": 15.864967376110144,
+    "startup": 0.6040322909830138,
+    "planning": 0.10762237489689142,
+    "junit_json": 0.5206942909862846,
+    "html": 0.08058979199267924,
+    "launcher_elapsed": 17.177906124969013,
+    "process_peak_rss_bytes": 377274368,
+    "sampled_tree_rss_bytes": 2310635520,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991537,
+      "json": 0,
+      "report": 2579909,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/03-main",
+    "wall": 19.04618208296597,
+    "execution": 17.510751415858977,
+    "startup": 0.7834782910067588,
+    "planning": 0.10789404308889061,
+    "junit_json": 0.48807866603601724,
+    "html": 0.053177749970927835,
+    "launcher_elapsed": 18.94338016596157,
+    "process_peak_rss_bytes": 347652096,
+    "sampled_tree_rss_bytes": 2105688064,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991535,
+      "json": 0,
+      "report": 2579648,
+      "jpg": 0
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-light-8000/03-branch",
+    "wall": 14.73301204200834,
+    "execution": 13.254141623852775,
+    "startup": 0.8349471669644117,
+    "planning": 0.09763775009196252,
+    "junit_json": 0.3790132920257747,
+    "html": 0.07070579205173999,
+    "launcher_elapsed": 14.636445624986663,
+    "process_peak_rss_bytes": 275808256,
+    "sampled_tree_rss_bytes": 2134671360,
+    "verdicts": {
+      "PASS": 16004,
+      "FAIL": 0,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 15991535,
+      "json": 0,
+      "report": 2580217,
+      "jpg": 0
+    }
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-profile-pool/01-main",
+    "wall": 108.94729016697966,
+    "execution": 108.09016904293094,
+    "startup": 0.40687008295208216,
+    "planning": 0.016494666109792888,
+    "junit_json": 0.090432666009292,
+    "html": 0.2683280420023948,
+    "launcher_elapsed": 108.8722945000045,
+    "process_peak_rss_bytes": 219004928,
+    "sampled_tree_rss_bytes": 2341044224,
+    "verdicts": {
+      "PASS": 844,
+      "FAIL": 240,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 1866175,
+      "json": 0,
+      "report": 14731300,
+      "jpg": 27835652
+    }
+  }
+]

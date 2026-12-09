@@ -1,0 +1,152 @@
+[
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/01-main",
+    "wall": 17.62617954192683,
+    "execution": 17.121162499999627,
+    "startup": 0.41548154107294977,
+    "planning": 0.0023620419669896364,
+    "junit_json": 0.0056887500686571,
+    "html": 0.008406749926507473,
+    "launcher_elapsed": 17.55310158303473,
+    "process_peak_rss_bytes": 161234944,
+    "sampled_tree_rss_bytes": 2315059200,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253305,
+      "json": 0,
+      "report": 1968901,
+      "jpg": 3789604
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/01-branch",
+    "wall": 18.6421016670065,
+    "execution": 17.983683791011572,
+    "startup": 0.529439833946526,
+    "planning": 0.0023557920940220356,
+    "junit_json": 0.005513416952453554,
+    "html": 0.009120082948356867,
+    "launcher_elapsed": 18.53011291695293,
+    "process_peak_rss_bytes": 159973376,
+    "sampled_tree_rss_bytes": 2305687552,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253299,
+      "json": 0,
+      "report": 1968895,
+      "jpg": 3789604
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/02-branch",
+    "wall": 17.48103095893748,
+    "execution": 16.80011166690383,
+    "startup": 0.5329934160690755,
+    "planning": 0.00236791605129838,
+    "junit_json": 0.00679737504106015,
+    "html": 0.011010291986167431,
+    "launcher_elapsed": 17.353280666051432,
+    "process_peak_rss_bytes": 160038912,
+    "sampled_tree_rss_bytes": 2272804864,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253293,
+      "json": 0,
+      "report": 1968901,
+      "jpg": 3789604
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/02-main",
+    "wall": 18.25986670795828,
+    "execution": 17.591510709142312,
+    "startup": 0.5492754579754546,
+    "planning": 0.0024110828526318073,
+    "junit_json": 0.007013541995547712,
+    "html": 0.009817957994528115,
+    "launcher_elapsed": 18.160028749960475,
+    "process_peak_rss_bytes": 161316864,
+    "sampled_tree_rss_bytes": 2301132800,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253277,
+      "json": 0,
+      "report": 1968895,
+      "jpg": 3789604
+    }
+  },
+  {
+    "label": "main",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/03-main",
+    "wall": 16.801108834100887,
+    "execution": 16.119988624937832,
+    "startup": 0.553420125041157,
+    "planning": 0.0029493749607354403,
+    "junit_json": 0.007183667039498687,
+    "html": 0.011449625017121434,
+    "launcher_elapsed": 16.694991416996345,
+    "process_peak_rss_bytes": 150093824,
+    "sampled_tree_rss_bytes": 2254225408,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253291,
+      "json": 0,
+      "report": 1968901,
+      "jpg": 3789604
+    }
+  },
+  {
+    "label": "branch",
+    "folder": "/private/tmp/optics-scale-matched/pool-24/03-branch",
+    "wall": 16.85879583400674,
+    "execution": 16.184074791846797,
+    "startup": 0.5702971670543775,
+    "planning": 0.0024193330900743604,
+    "junit_json": 0.006374999997206032,
+    "html": 0.009877583011984825,
+    "launcher_elapsed": 16.77304387500044,
+    "process_peak_rss_bytes": 150208512,
+    "sampled_tree_rss_bytes": 2246787072,
+    "verdicts": {
+      "PASS": 116,
+      "FAIL": 32,
+      "ERROR": 0,
+      "NOT_RUN": 0
+    },
+    "bytes": {
+      "xml": 253293,
+      "json": 0,
+      "report": 1968901,
+      "jpg": 3789604
+    }
+  }
+]
