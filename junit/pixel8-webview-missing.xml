@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="final-pixel8-webview-missing" id="f7a85c50-71cf-4e45-9178-8220c1a40336" tests="1" failures="1" errors="0" skipped="0" time="28.39" timestamp="2026-12-09T16:44:21.748+05:30">
+    <testcase name="Checkout validates the order response" id="d4dbcfdc-cbfc-4a95-9411-b37be7e42e13" classname="final-pixel8-webview-missing" kind="test" time="28.39" timestamp="2026-12-09T16:44:21.748+05:30" status="FAIL">
+      <kw name="Checkout" type="setup" status="FAIL" starttime="20261209 16:44:21.748" message="Cannot check JSONPath '$'; its body is not kept: empty" code="E0401" endtime="20261209 16:44:50.137" elapsed="28.39">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:44:21.748" endtime="20261209 16:44:38.374" elapsed="16.63" />
+        <kw name="Press Element" status="PASS" starttime="20261209 16:44:38.375" endtime="20261209 16:44:40.398" elapsed="2.02">
+          <lookup strategy="Text" time="1.112" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... FAIL (error: E0201: 'Open checkout' is not on the screen.)</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Read Data" status="PASS" starttime="20261209 16:44:40.399" endtime="20261209 16:44:40.400" elapsed="0.00" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:44:40.400" endtime="20261209 16:44:42.296" elapsed="1.90">
+          <lookup strategy="Text" time="1.538" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.99999395897612s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:44:42.296" endtime="20261209 16:44:46.544" elapsed="4.25">
+          <lookup strategy="Text" time="2.964" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:44:46.544" endtime="20261209 16:44:47.583" elapsed="1.04">
+          <lookup strategy="Text" time="0.593" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999992999946699s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:44:47.583" endtime="20261209 16:44:47.981" elapsed="0.40">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="FAIL" starttime="20261209 16:44:47.982" message="Cannot check JSONPath '$'; its body is not kept: empty" code="E0401" endtime="20261209 16:44:48.373" elapsed="0.39">
+          <log>Cannot check JSONPath '$'; its body is not kept: empty</log>
+        </kw>
+      </kw>
+      <failure message="Cannot check JSONPath '$'; its body is not kept: empty" type="Failure" code="E0401">Cannot check JSONPath '$'; its body is not kept: empty</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

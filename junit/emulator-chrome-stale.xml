@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="emulator-chrome-stale" id="7f1acdb9-8cb0-4a61-8109-56e9e6fd59c7" tests="1" failures="0" errors="0" skipped="0" time="9.71" timestamp="2026-12-09T16:33:34.871+05:30">
+    <testcase name="Checkout validates the order response" id="9b20844f-85fb-4dde-9ab0-21eae06dd861" classname="emulator-chrome-stale" kind="test" time="9.71" timestamp="2026-12-09T16:33:34.871+05:30" status="PASS">
+      <kw name="Checkout" type="setup" status="PASS" starttime="20261209 16:33:34.871" endtime="20261209 16:33:44.585" elapsed="9.71">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:33:34.871" endtime="20261209 16:33:39.635" elapsed="4.76" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:33:39.635" endtime="20261209 16:33:41.505" elapsed="1.87">
+          <lookup strategy="Text" time="1.747" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.99999845889397s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:33:41.505" endtime="20261209 16:33:43.871" elapsed="2.37">
+          <lookup strategy="Text" time="1.785" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:33:43.872" endtime="20261209 16:33:44.079" elapsed="0.21">
+          <lookup strategy="Text" time="0.105" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.99999762501102s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:33:44.079" endtime="20261209 16:33:44.184" elapsed="0.10">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="PASS" starttime="20261209 16:33:44.184" endtime="20261209 16:33:44.584" elapsed="0.40" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

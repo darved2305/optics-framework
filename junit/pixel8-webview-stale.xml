@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="final-pixel8-webview-stale" id="98e9456d-6742-4ca7-a121-726b6fed7fe1" tests="1" failures="0" errors="0" skipped="0" time="28.28" timestamp="2026-12-09T16:43:52.284+05:30">
+    <testcase name="Checkout validates the order response" id="a10ba0bb-f99d-4a75-b1bf-53526bad9f5f" classname="final-pixel8-webview-stale" kind="test" time="28.28" timestamp="2026-12-09T16:43:52.284+05:30" status="PASS">
+      <kw name="Checkout" type="setup" status="PASS" starttime="20261209 16:43:52.285" endtime="20261209 16:44:20.562" elapsed="28.28">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:43:52.286" endtime="20261209 16:44:10.548" elapsed="18.26" />
+        <kw name="Press Element" status="PASS" starttime="20261209 16:44:10.549" endtime="20261209 16:44:12.787" elapsed="2.24">
+          <lookup strategy="Text" time="1.130" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... FAIL (error: E0201: 'Open checkout' is not on the screen.)</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Read Data" status="PASS" starttime="20261209 16:44:12.787" endtime="20261209 16:44:12.788" elapsed="0.00" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:44:12.789" endtime="20261209 16:44:14.277" elapsed="1.49">
+          <lookup strategy="Text" time="1.089" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999996500089765s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:44:14.278" endtime="20261209 16:44:18.654" elapsed="4.38">
+          <lookup strategy="Text" time="3.000" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:44:18.654" endtime="20261209 16:44:19.693" elapsed="1.04">
+          <lookup strategy="Text" time="0.549" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999996500089765s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:44:19.693" endtime="20261209 16:44:20.039" elapsed="0.35">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="PASS" starttime="20261209 16:44:20.040" endtime="20261209 16:44:20.561" elapsed="0.52" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

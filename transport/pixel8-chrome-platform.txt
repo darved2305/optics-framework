@@ -1,0 +1,12 @@
+{
+  "name": "final-pixel8-chrome-accepted",
+  "status": "done",
+  "device": "Google Pixel 8",
+  "os": "android",
+  "os_version": "14.0",
+  "browser": "chrome_android"
+}
+2026-12-09 11:13:10:747 - [fb8f78a6][Chromedriver@d259] Chromedriver version: 152.0.7977.54
+
+Appium v3.9.0 creating new AndroidUiautomator2Driver (v8.7.2) session
+Chrome/152.0.7977.54

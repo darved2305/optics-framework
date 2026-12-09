@@ -1,0 +1,28 @@
+{"time": 1796814219.879889, "event": "request", "run": "emulator-chrome-stale", "kind": "stale", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "stale"}}
+{"time": 1796814223.8560488, "event": "request", "run": "emulator-chrome-stale", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796814223.85622, "event": "response", "run": "emulator-chrome-stale", "kind": "stale", "status": 200, "body": {"accepted": false, "decision": "old request"}}
+{"time": 1796814224.511584, "event": "response", "run": "emulator-chrome-stale", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796814286.1692648, "event": "request", "run": "emulator-webview-stale", "kind": "stale", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "stale"}}
+{"time": 1796814289.415215, "event": "request", "run": "emulator-webview-stale", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796814289.415322, "event": "response", "run": "emulator-webview-stale", "kind": "stale", "status": 200, "body": {"accepted": false, "decision": "old request"}}
+{"time": 1796814290.070574, "event": "response", "run": "emulator-webview-stale", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796814798.737866, "event": "request", "run": "final-pixel8-chrome-accepted", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796814799.391832, "event": "response", "run": "final-pixel8-chrome-accepted", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796814801.37296, "event": "request", "run": "final-pixel8-webview-accepted", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796814802.0264409, "event": "response", "run": "final-pixel8-webview-accepted", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796814823.242613, "event": "request", "run": "final-pixel8-chrome-rejected", "kind": "rejected", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "rejected"}}
+{"time": 1796814823.2427971, "event": "response", "run": "final-pixel8-chrome-rejected", "kind": "rejected", "status": 409, "body": {"accepted": false, "decision": "stock rejected", "access_token": "checkout.synthetic-12345"}}
+{"time": 1796814826.704732, "event": "request", "run": "final-pixel8-webview-rejected", "kind": "rejected", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "rejected"}}
+{"time": 1796814826.705108, "event": "response", "run": "final-pixel8-webview-rejected", "kind": "rejected", "status": 409, "body": {"accepted": false, "decision": "stock rejected", "access_token": "checkout.synthetic-12345"}}
+{"time": 1796814853.030745, "event": "request", "run": "final-pixel8-webview-stale", "kind": "stale", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "stale"}}
+{"time": 1796814858.673861, "event": "request", "run": "final-pixel8-webview-stale", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796814858.674068, "event": "response", "run": "final-pixel8-webview-stale", "kind": "stale", "status": 200, "body": {"accepted": false, "decision": "old request"}}
+{"time": 1796814859.3275409, "event": "response", "run": "final-pixel8-webview-stale", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796814886.572356, "event": "request", "run": "final-pixel8-webview-missing", "kind": "missing", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "missing"}}
+{"time": 1796814886.572468, "event": "response", "run": "final-pixel8-webview-missing", "kind": "missing", "status": 204, "body": null}
+{"time": 1796815003.5817091, "event": "request", "run": "main3723-pixel8-chrome", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796815004.239677, "event": "response", "run": "main3723-pixel8-chrome", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796815008.438796, "event": "request", "run": "final-pixel8-webview-delayed", "kind": "delayed", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "delayed"}}
+{"time": 1796815012.4419909, "event": "response", "run": "final-pixel8-webview-delayed", "kind": "delayed", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}
+{"time": 1796815029.423114, "event": "request", "run": "main3723-pixel8-webview", "kind": "accepted", "body": {"sku": "canvas-tote", "quantity": 1, "kind": "accepted"}}
+{"time": 1796815030.077989, "event": "response", "run": "main3723-pixel8-webview", "kind": "accepted", "status": 200, "body": {"accepted": true, "decision": "order accepted"}}

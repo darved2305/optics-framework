@@ -1,0 +1,9 @@
+14
+34
+sdk_gphone64_arm64
+    versionName=113.0.5672.136
+    versionName=113.0.5672.136
+  Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+4.0.2
+- uiautomator2@10.4.1 [installed (npm)]
+ChromeDriver 113.0.5672.63 (0e1a4471d5ae5bf128b1bd8f4d627c8cbd55f70c-refs/branch-heads/5672@{#912})

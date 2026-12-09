@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="final-pixel8-chrome-accepted" id="abe7af03-d5cc-4b56-bd79-cf904d98df00" tests="1" failures="0" errors="0" skipped="0" time="22.26" timestamp="2026-12-09T16:42:57.786+05:30">
+    <testcase name="Checkout validates the order response" id="445bf964-f090-4198-b452-b2b1b0974d1a" classname="final-pixel8-chrome-accepted" kind="test" time="22.26" timestamp="2026-12-09T16:42:57.786+05:30" status="PASS">
+      <kw name="Checkout" type="setup" status="PASS" starttime="20261209 16:42:57.786" endtime="20261209 16:43:20.051" elapsed="22.26">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:42:57.787" endtime="20261209 16:43:14.251" elapsed="16.46" />
+        <kw name="Read Data" status="PASS" starttime="20261209 16:43:14.253" endtime="20261209 16:43:14.261" elapsed="0.01" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:43:14.261" endtime="20261209 16:43:16.099" elapsed="1.84">
+          <lookup strategy="Text" time="1.484" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999981375061907s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:43:16.101" endtime="20261209 16:43:18.729" elapsed="2.63">
+          <lookup strategy="Text" time="1.558" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:43:18.729" endtime="20261209 16:43:19.406" elapsed="0.68">
+          <lookup strategy="Text" time="0.352" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999988583964296s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:43:19.406" endtime="20261209 16:43:19.726" elapsed="0.32">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="PASS" starttime="20261209 16:43:19.726" endtime="20261209 16:43:20.051" elapsed="0.32" />
+      </kw>
+    </testcase>
+  </testsuite>
+</testsuites>

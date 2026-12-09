@@ -1,0 +1,13 @@
+{"event": "session", "id": "2a72d00f-e205-4ede-bf76-f0077f899120", "context": "NATIVE_APP"}
+{"event": "armed", "context": "WEBVIEW_org.optics.checkout", "handle": "A49DAFB68BC5FF8D4690C54BB9FDED91"}
+{"event": "network.enable", "result": {}}
+{"event": "performance.enable", "result": {}}
+{"event": "timestamp", "metrics": []}
+{"event": "pre_tap", "context": "NATIVE_APP"}
+{"event": "post_tap", "context": "NATIVE_APP"}
+{"event": "optics_baseline", "code": "E0105", "message": "E0105: 'wait_for_response' is not supported by the Appium driver."}
+{"event": "cdp_event", "target": "A49DAFB68BC5FF8D4690C54BB9FDED91", "method": "Network.requestWillBeSent", "params": {"requestId": "9854.3", "timestamp": 368.550495, "type": "Fetch", "method": "POST", "path": "/api/orders"}}
+{"event": "cdp_event", "target": "A49DAFB68BC5FF8D4690C54BB9FDED91", "method": "Network.responseReceived", "params": {"requestId": "9854.3", "status": 200}}
+{"event": "cdp_event", "target": "A49DAFB68BC5FF8D4690C54BB9FDED91", "method": "Network.loadingFinished", "params": {"encodedDataLength": 191, "requestId": "9854.3", "shouldReportCorbBlocking": false, "timestamp": 369.210251}}
+{"event": "cdp_body", "result": {"base64Encoded": false, "body": "{\"accepted\": true, \"decision\": \"order accepted\"}"}}
+{"event": "session_deleted"}

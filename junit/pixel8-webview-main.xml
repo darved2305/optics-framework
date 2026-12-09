@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main3723-pixel8-webview" id="fad13a3e-1381-46d3-9e5c-e0e7bf396cf6" tests="1" failures="1" errors="0" skipped="0" time="24.43" timestamp="2026-12-09T16:46:47.825+05:30">
+    <testcase name="Checkout validates the order response" id="a98b8b3b-fe5a-4a9d-ba4a-14b833e90878" classname="main3723-pixel8-webview" kind="test" time="24.43" timestamp="2026-12-09T16:46:47.825+05:30" status="FAIL">
+      <kw name="Checkout" type="setup" status="FAIL" starttime="20261209 16:46:47.826" message="'wait_for_response' is not supported by the Appium driver." code="E0105" endtime="20261209 16:47:12.256" elapsed="24.43">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:46:47.826" endtime="20261209 16:47:02.089" elapsed="14.26" />
+        <kw name="Press Element" status="PASS" starttime="20261209 16:47:02.089" endtime="20261209 16:47:04.115" elapsed="2.03">
+          <lookup strategy="Text" time="1.413" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... FAIL (error: E0201: 'Open checkout' is not on the screen.)</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Read Data" status="PASS" starttime="20261209 16:47:04.115" endtime="20261209 16:47:04.116" elapsed="0.00" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:47:04.116" endtime="20261209 16:47:05.747" elapsed="1.63">
+          <lookup strategy="Text" time="1.246" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999996291007847s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:47:05.747" endtime="20261209 16:47:09.407" elapsed="3.66">
+          <lookup strategy="Text" time="2.843" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:47:09.408" endtime="20261209 16:47:10.375" elapsed="0.97">
+          <lookup strategy="Text" time="0.619" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999975583981723s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:47:10.376" endtime="20261209 16:47:10.730" elapsed="0.35">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="FAIL" starttime="20261209 16:47:10.731" message="'wait_for_response' is not supported by the Appium driver." code="E0105" endtime="20261209 16:47:10.735" elapsed="0.00">
+          <log>'wait_for_response' is not supported by the Appium driver.</log>
+        </kw>
+      </kw>
+      <failure message="'wait_for_response' is not supported by the Appium driver." type="Failure" code="E0105">'wait_for_response' is not supported by the Appium driver.
+Use a different keyword on this platform.</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

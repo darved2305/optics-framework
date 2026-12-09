@@ -1,0 +1,100 @@
+[
+  {
+    "run": "main3723-pixel8-chrome",
+    "name": "Wait For Response",
+    "status": "FAIL",
+    "starttime": "20261209 16:46:44.791",
+    "message": "'wait_for_response' is not supported by the Appium driver.",
+    "code": "E0105",
+    "endtime": "20261209 16:46:44.794",
+    "elapsed": "0.00"
+  },
+  {
+    "run": "main3723-pixel8-webview",
+    "name": "Wait For Response",
+    "status": "FAIL",
+    "starttime": "20261209 16:47:10.731",
+    "message": "'wait_for_response' is not supported by the Appium driver.",
+    "code": "E0105",
+    "endtime": "20261209 16:47:10.735",
+    "elapsed": "0.00"
+  },
+  {
+    "run": "final-pixel8-chrome-accepted",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:43:19.726",
+    "endtime": "20261209 16:43:20.051",
+    "elapsed": "0.32"
+  },
+  {
+    "run": "final-pixel8-chrome-rejected",
+    "name": "Wait For Response",
+    "status": "FAIL",
+    "starttime": "20261209 16:43:44.029",
+    "message": "The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {\"accepted\": false, \"decision\": \"stock rejected\", \"access_token\": \"****\"}",
+    "code": "E0401",
+    "endtime": "20261209 16:43:44.332",
+    "elapsed": "0.30"
+  },
+  {
+    "run": "final-pixel8-webview-accepted",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:43:22.864",
+    "endtime": "20261209 16:43:23.323",
+    "elapsed": "0.46"
+  },
+  {
+    "run": "final-pixel8-webview-rejected",
+    "name": "Wait For Response",
+    "status": "FAIL",
+    "starttime": "20261209 16:43:47.932",
+    "message": "The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {\"accepted\": false, \"decision\": \"stock rejected\", \"access_token\": \"****\"}",
+    "code": "E0401",
+    "endtime": "20261209 16:43:48.396",
+    "elapsed": "0.46"
+  },
+  {
+    "run": "final-pixel8-webview-stale",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:44:20.040",
+    "endtime": "20261209 16:44:20.561",
+    "elapsed": "0.52"
+  },
+  {
+    "run": "final-pixel8-webview-delayed",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:46:49.629",
+    "endtime": "20261209 16:46:52.573",
+    "elapsed": "2.94"
+  },
+  {
+    "run": "final-pixel8-webview-missing",
+    "name": "Wait For Response",
+    "status": "FAIL",
+    "starttime": "20261209 16:44:47.982",
+    "message": "Cannot check JSONPath '$'; its body is not kept: empty",
+    "code": "E0401",
+    "endtime": "20261209 16:44:48.373",
+    "elapsed": "0.39"
+  },
+  {
+    "run": "emulator-chrome-stale",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:33:44.184",
+    "endtime": "20261209 16:33:44.584",
+    "elapsed": "0.40"
+  },
+  {
+    "run": "emulator-webview-stale",
+    "name": "Wait For Response",
+    "status": "PASS",
+    "starttime": "20261209 16:34:49.751",
+    "endtime": "20261209 16:34:50.188",
+    "elapsed": "0.44"
+  }
+]

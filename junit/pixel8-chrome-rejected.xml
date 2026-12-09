@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="final-pixel8-chrome-rejected" id="7ae0b760-fdc3-4678-895c-e3d1ac49a2a4" tests="1" failures="1" errors="0" skipped="0" time="24.21" timestamp="2026-12-09T16:43:21.525+05:30">
+    <testcase name="Checkout validates the order response" id="887ed24a-76be-4ed2-9813-bfb0b281fcb2" classname="final-pixel8-chrome-rejected" kind="test" time="24.21" timestamp="2026-12-09T16:43:21.525+05:30" status="FAIL">
+      <kw name="Checkout" type="setup" status="FAIL" starttime="20261209 16:43:21.526" message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" code="E0401" endtime="20261209 16:43:45.737" elapsed="24.21">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:43:21.526" endtime="20261209 16:43:38.169" elapsed="16.64" />
+        <kw name="Read Data" status="PASS" starttime="20261209 16:43:38.170" endtime="20261209 16:43:38.172" elapsed="0.00" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:43:38.172" endtime="20261209 16:43:40.118" elapsed="1.95">
+          <lookup strategy="Text" time="1.594" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999984874972142s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:43:40.119" endtime="20261209 16:43:42.903" elapsed="2.78">
+          <lookup strategy="Text" time="1.623" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:43:42.903" endtime="20261209 16:43:43.720" elapsed="0.82">
+          <lookup strategy="Text" time="0.458" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.9999947079923s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:43:43.720" endtime="20261209 16:43:44.029" elapsed="0.31">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="FAIL" starttime="20261209 16:43:44.029" message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" code="E0401" endtime="20261209 16:43:44.332" elapsed="0.30">
+          <log>The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {"accepted": false, "decision": "stock rejected", "access_token": "****"}</log>
+        </kw>
+      </kw>
+      <failure message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" type="Failure" code="E0401">The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {"accepted": false, "decision": "stock rejected", "access_token": "****"}</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

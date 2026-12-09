@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="final-pixel8-webview-rejected" id="a72aecf5-a26b-4755-8cc2-5a7435d3041b" tests="1" failures="1" errors="0" skipped="0" time="25.55" timestamp="2026-12-09T16:43:24.856+05:30">
+    <testcase name="Checkout validates the order response" id="7710ecc2-2546-4b69-bd77-c4d753b742d2" classname="final-pixel8-webview-rejected" kind="test" time="25.55" timestamp="2026-12-09T16:43:24.856+05:30" status="FAIL">
+      <kw name="Checkout" type="setup" status="FAIL" starttime="20261209 16:43:24.856" message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" code="E0401" endtime="20261209 16:43:50.405" elapsed="25.55">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:43:24.856" endtime="20261209 16:43:38.649" elapsed="13.79" />
+        <kw name="Press Element" status="PASS" starttime="20261209 16:43:38.649" endtime="20261209 16:43:40.714" elapsed="2.06">
+          <lookup strategy="Text" time="1.121" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... FAIL (error: E0201: 'Open checkout' is not on the screen.)</log>
+          <log>Trying TextElementStrategy on 'Open checkout' ... SUCCESS</log>
+        </kw>
+        <kw name="Read Data" status="PASS" starttime="20261209 16:43:40.714" endtime="20261209 16:43:40.715" elapsed="0.00" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:43:40.715" endtime="20261209 16:43:42.362" elapsed="1.65">
+          <lookup strategy="Text" time="1.319" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999993375036865s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:43:42.362" endtime="20261209 16:43:46.686" elapsed="4.32">
+          <lookup strategy="Text" time="3.062" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:43:46.686" endtime="20261209 16:43:47.551" elapsed="0.86">
+          <lookup strategy="Text" time="0.508" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999992458033375s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:43:47.552" endtime="20261209 16:43:47.931" elapsed="0.38">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="FAIL" starttime="20261209 16:43:47.932" message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" code="E0401" endtime="20261209 16:43:48.396" elapsed="0.46">
+          <log>The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {"accepted": false, "decision": "stock rejected", "access_token": "****"}</log>
+        </kw>
+      </kw>
+      <failure message="The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {&quot;accepted&quot;: false, &quot;decision&quot;: &quot;stock rejected&quot;, &quot;access_token&quot;: &quot;****&quot;}" type="Failure" code="E0401">The response failed '$['decision'] == 'order accepted'' at JSONPath '$': the value is {"accepted": false, "decision": "stock rejected", "access_token": "****"}</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

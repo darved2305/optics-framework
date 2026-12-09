@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites>
+  <testsuite name="main3723-pixel8-chrome" id="fe211415-c821-4742-8e0d-87bf4e2a1a60" tests="1" failures="1" errors="0" skipped="0" time="20.26" timestamp="2026-12-09T16:46:26.032+05:30">
+    <testcase name="Checkout validates the order response" id="05a5133e-8c08-41f6-a01d-58d72ab3f23f" classname="main3723-pixel8-chrome" kind="test" time="20.26" timestamp="2026-12-09T16:46:26.032+05:30" status="FAIL">
+      <kw name="Checkout" type="setup" status="FAIL" starttime="20261209 16:46:26.032" message="'wait_for_response' is not supported by the Appium driver." code="E0105" endtime="20261209 16:46:46.294" elapsed="20.26">
+        <kw name="Launch App" status="PASS" starttime="20261209 16:46:26.032" endtime="20261209 16:46:38.322" elapsed="12.29" />
+        <kw name="Read Data" status="PASS" starttime="20261209 16:46:38.323" endtime="20261209 16:46:38.330" elapsed="0.01" />
+        <kw name="Assert Presence" status="PASS" starttime="20261209 16:46:38.331" endtime="20261209 16:46:40.981" elapsed="2.65">
+          <lookup strategy="Text" time="2.226" />
+          <log>Asserting (assert_elements) elements: ['css=#place-order'] with rule: any and timeout: 14.999993792036548s</log>
+          <log>Trying TextElementStrategy on '['css=#place-order']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Press Element" status="PASS" starttime="20261209 16:46:40.981" endtime="20261209 16:46:43.587" elapsed="2.61">
+          <lookup strategy="Text" time="1.837" />
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+          <log>Trying TextElementStrategy on 'css=#place-order' ... SUCCESS</log>
+        </kw>
+        <kw name="Assert Visibility" status="PASS" starttime="20261209 16:46:43.587" endtime="20261209 16:46:44.412" elapsed="0.82">
+          <lookup strategy="Text" time="0.380" />
+          <log>Asserting (assert_elements_visible) elements: ['css=#banner'] with rule: any and timeout: 14.999996208003722s</log>
+          <log>Trying TextElementStrategy on '['css=#banner']' ... SUCCESS</log>
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Capture Screenshot" status="PASS" starttime="20261209 16:46:44.412" endtime="20261209 16:46:44.790" elapsed="0.38">
+          <log>Trying ScreenshotStrategy on 'screenshot' ... SUCCESS</log>
+        </kw>
+        <kw name="Wait For Response" status="FAIL" starttime="20261209 16:46:44.791" message="'wait_for_response' is not supported by the Appium driver." code="E0105" endtime="20261209 16:46:44.794" elapsed="0.00">
+          <log>'wait_for_response' is not supported by the Appium driver.</log>
+        </kw>
+      </kw>
+      <failure message="'wait_for_response' is not supported by the Appium driver." type="Failure" code="E0105">'wait_for_response' is not supported by the Appium driver.
+Use a different keyword on this platform.</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
